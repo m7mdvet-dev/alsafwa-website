@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الصفوة الدوائية | Alsafwa Pharmaceutical</title>
+<meta name="claude:search" content="Bilingual Arabic and English website for a veterinary medicines company, split into pages: home, our products catalogue grouped by supplier company, a pre-order shop for camel racing medicines with prices, details and a shopping bag, and a contact page. The bag sends the order as a WhatsApp message. Deep teal bands with a coral accent and an illustrated hero.">
+<meta name="description" content="الصفوة الدوائية - أدوية بيطرية وأدوية سباق الهجن | Alsafwa Pharmaceutical - veterinary and camel racing medicines">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121110);--ink:light-dark(#1b1a17,#f1ece2);--mut:light-dark(#5e584c,#b5ad9c);
+--deep:#1b1a17;--deep2:light-dark(#f5f0e6,#25221c);--acc:#c39a4a;--gold:#d9b465;--card:light-dark(#ffffff,#1c1a16);--line:light-dark(#e4dccb,#3a352b);--wa:#1fa855;--sand:light-dark(#f6ead6,#2a2418)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Cairo,Inter,system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:Inter,Cairo,system-ui,sans-serif}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px)}
+section{padding:64px 0}
+.lead{color:var(--mut);max-width:62ch;font-size:17px}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:10px;min-height:44px;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn-wa::before{content:'';width:22px;height:22px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.ci a.wa-link svg{color:#1fa855}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 20px #0004;z-index:20}.fab svg{width:32px;height:32px}
+.btn-acc{background:var(--acc);color:#1b1a17}.btn-wa{background:var(--wa);color:#fff}.btn-deep{background:var(--deep);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #ffffff88}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff}
+header .w{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo svg{width:36px;height:36px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto;align-items:center}
+nav a{text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:600;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center;min-height:44px}
+nav a small{font-size:12px;font-weight:400;color:#d9c79c}
+nav a:hover{background:#ffffff1a}
+nav a.on{background:var(--gold);color:#1b1a17}nav a.on small{color:#4b6168}
+.bag{flex-direction:row!important;align-items:center;gap:6px}
+.cart-ic{width:22px;height:22px;flex:none}
+.camel-ic{width:32px;height:27px;flex:none}
+nav .col{display:flex;flex-direction:column;line-height:1.3}
+.bag i{font-style:normal;background:var(--acc);color:#fff;border-radius:99px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:13px;padding:0 6px}
+#lang{background:#ffffff1f;color:#fff;min-height:40px;padding:6px 14px}
+@media(max-width:900px){nav{order:3;width:100%;flex-wrap:wrap;justify-content:center;gap:4px;padding-bottom:10px;margin:0}nav a{flex:none;padding:6px 10px;font-size:14px}}
+@media(min-width:901px) and (max-width:1360px){header .w{gap:10px}nav a{padding:6px 8px;font-size:14px}html[lang=en] .logo{font-size:17px}}
+.view{display:none}.view.on{display:block}
+.band{background:var(--deep);color:#fff;padding:40px 0}
+.band h1{font-size:clamp(32px,4.6vw,48px);margin:0}
+.band p{color:#e6dcc6;margin:.4em 0 0;max-width:62ch}
+.band.sand{background:#7a4f1d}.band.sand p{color:#f3e2c8}
+.hero{background:var(--deep);color:#fff;padding:40px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,52px);line-height:1.1}
+.hero p{font-size:18px;color:#e6dcc6;max-width:52ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero svg{width:100%;height:auto;max-height:440px}
+@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:260px;order:-1}}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.vals{display:grid;gap:14px}
+.vals div{background:var(--deep2);border-radius:14px;padding:18px 20px}
+.vals h3{font-size:18px;margin:0 0 4px}.vals p{margin:0;color:var(--mut)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+.alt{background:var(--deep2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc svg{width:44px;height:44px;color:var(--acc)}
+.svc h3{font-size:19px;margin:12px 0 6px}.svc p{margin:0;color:var(--mut)}
+.gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gate{display:block;text-decoration:none;border-radius:18px;padding:26px;color:#fff;min-height:170px}
+.gate h3{font-size:24px;margin:0 0 6px}.gate p{margin:0;color:#ffffffd9}
+.gate.g1{background:var(--deep)}.gate.g2{background:#7a4f1d}.gate.g3{background:#8c6a2c}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tabs button{background:var(--deep2);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--deep);color:#fff}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.tools input,.tools select{flex:1 1 220px;font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.tools select{flex:0 1 220px}
+.cinfo{color:var(--mut);margin:14px 0 0}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.p .cat{font-size:13px;font-weight:700;color:var(--acc)}
+.p h3{font-size:18px;margin:0}
+.p .sp{font-size:14px;color:var(--mut)}
+.p{padding:0;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.p:hover{box-shadow:0 8px 24px #0002}
+.p .im{background:linear-gradient(#f7f4ee,#ebe5d8);height:250px;display:flex;align-items:center;justify-content:center;padding:16px}
+.p .im img{max-width:100%;max-height:218px;width:auto;height:auto;object-fit:contain}
+.p .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.p .more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--deep);font-size:15px}
+:root[data-theme=dark] .p .more{color:#d9b465}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .p .more{color:#d9b465}}
+.pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px;align-items:start}
+@media(max-width:820px){.pd{grid-template-columns:minmax(0,1fr)}}
+.pd .im{background:linear-gradient(#f7f4ee,#ebe5d8);border-radius:18px;padding:28px;display:grid;place-items:center;position:sticky;top:90px}
+.pd .im img{max-width:100%;max-height:520px;object-fit:contain}
+.pd .im{gap:18px}.pd .im .im2{max-height:260px;border-top:1px solid #0000001a;padding-top:18px}
+@media(max-width:820px){.pd .im{position:static}.pd .im img{max-height:320px}}
+.pd h1{font-size:clamp(32px,4.4vw,46px);margin:4px 0 6px}
+.pd .co{font-weight:700;color:var(--acc)}
+.pd h2{font-size:21px;margin:26px 0 10px}
+.pd ul{margin:0;padding-inline-start:20px}.pd li{margin:4px 0}
+.facts{display:grid;gap:8px;margin-top:14px}
+.facts div{background:var(--deep2);border-radius:10px;padding:10px 14px}
+.facts small{display:block;color:var(--mut);font-size:13px}
+.dose{width:100%;border-collapse:collapse;font-size:15px}
+.dose th,.dose td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
+.dose th{background:var(--deep);color:var(--gold)}
+.back{display:inline-flex;margin-bottom:16px;font-weight:700;text-decoration:none;color:var(--mut);min-height:44px;align-items:center}
+.soon{background:var(--sand);border-radius:12px;padding:12px 16px;margin-top:18px}
+.logo img{height:52px;width:52px}
+.hero{border-bottom:3px solid var(--gold)}
+.hero h1{color:var(--gold)}
+.hero .mark{width:100%;max-width:460px;height:auto;justify-self:center;filter:drop-shadow(0 18px 40px #0008)}
+@media(max-width:760px){.hero .mark{max-width:240px;order:-1}}
+.p .cat,.pd .co,.rm{color:light-dark(#8a6420,#d9b465)}
+.callout{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--deep2);border-radius:16px;padding:18px 22px;margin-top:28px}
+.callout b{font-size:18px}
+.empty{color:var(--mut);padding:24px 0}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:20px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.item .ph{background:linear-gradient(#fbf6ec,#efe4cf);aspect-ratio:4/3;display:grid;place-items:center;cursor:pointer;border:0;padding:0;border-radius:0;width:100%}
+.item .ph{height:230px;aspect-ratio:auto!important;display:flex!important;align-items:center;justify-content:center}
+.item .ph img{max-width:82%;max-height:206px;width:auto;height:auto;object-fit:contain}
+.item .acts{flex-direction:column}
+.dl .ph img{max-width:90%;max-height:380px;object-fit:contain}
+.line .ph img{max-width:86%;max-height:86%;object-fit:contain}
+.instock{font-size:12.5px;font-weight:700;color:#fff;background:#1f8a4c;border-radius:6px;padding:2px 8px;align-self:flex-start}
+.oldp{font-size:15px;color:var(--mut)}.oldp s{font-weight:700}
+.item .acts a{flex:1;font-size:15px;padding:8px 10px;white-space:nowrap}
+.item .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.item h3{font-size:17px;margin:0}
+.item .sp{font-size:14px;color:var(--mut)}
+.price{font-size:22px;font-weight:800}
+.pre{font-size:12.5px;font-weight:700;color:#8a4f0e;background:var(--sand);border-radius:6px;padding:2px 8px;align-self:flex-start}
+:root[data-theme=dark] .pre{color:#f0c27a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pre{color:#f0c27a}}
+.item .acts{display:flex;gap:8px;margin-top:auto;padding-top:10px}
+.item .acts button{flex:1 1 auto;font-size:15px;padding:8px 10px;white-space:nowrap}.item .acts{flex-wrap:wrap}
+.added{background:var(--wa)!important;color:#fff!important}
+dialog{border:0;border-radius:18px;padding:0;max-width:760px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0009}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);position:relative}
+.dl .ph{background:var(--sand);display:grid;place-items:center;padding:24px}.dl .ph svg{width:70%}
+.dl .bd{padding:24px;display:grid;gap:10px;align-content:start}
+.dl dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}
+.dl dt{color:var(--mut)}.dl dd{margin:0}
+.x{position:absolute;inset-inline-end:10px;top:10px;background:var(--deep2);color:var(--ink);width:44px;padding:0}
+@media(max-width:640px){.dl{grid-template-columns:minmax(0,1fr)}.dl .ph svg{width:36%}}
+.qrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.stepper{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stepper button{background:var(--deep2);color:var(--ink);border-radius:0;width:44px;padding:0}
+.stepper span{min-width:44px;display:grid;place-items:center;font-weight:700}
+.cart{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.cart{grid-template-columns:minmax(0,1fr)}}
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.line .ph{background:var(--sand);border-radius:10px;aspect-ratio:1;display:grid;place-items:center}.line .ph svg{width:60%}
+.line h3{font-size:16px;margin:0}.line button.ph{border:0;padding:0;cursor:pointer;width:64px}.line .ln{all:unset;cursor:pointer}.line .ln:hover{color:var(--acc);text-decoration:underline}.line .sp{font-size:14px;color:var(--mut)}
+.line .end{display:grid;gap:6px;justify-items:end}
+.rm{background:none;color:var(--acc);min-height:32px;padding:0 4px;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.ci{display:grid;gap:12px;align-content:start}
+.ci a,.ci div{display:flex;gap:12px;align-items:center;background:var(--deep2);border-radius:12px;padding:14px 16px;text-decoration:none}
+.ci svg{width:26px;height:26px;flex:none;color:var(--acc)}
+.ci small{display:block;color:var(--mut);font-size:13px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px}
+form.sum{background:var(--deep2);border:0;position:sticky;top:90px}
+.sum .tot{display:flex;justify-content:space-between;font-size:20px;font-weight:800}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px;font-weight:400}
+textarea{min-height:110px;resize:vertical}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.f2{grid-template-columns:minmax(0,1fr)}}
+.msg{display:none;background:var(--deep2);border-radius:12px;padding:14px}
+.sum .msg{background:var(--card)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-top:10px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+details p{color:var(--mut);margin-top:0}
+footer{background:var(--deep);color:#d8ceb8;padding:32px 0;font-size:15px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer .w{padding-inline-end:90px}
+@media(max-width:600px){footer .w{flex-direction:column;padding-inline-end:20px;padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="w">
+  <a class="logo" href="#home">
+   <img src="img/logo-sm.webp" alt="">
+   <span data-i="brand">الصفوة الدوائية</span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#home" data-v="home" class="bag"><svg class="cart-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg><span data-i="nHome">الرئيسية</span></a>
+   <a href="#products" data-v="products" class="bag"><svg class="cart-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 2.5h7M9.5 2.5v3.5M14.5 2.5v3.5"/><rect x="6.5" y="6" width="11" height="15.5" rx="2.5"/><path d="M6.5 11h11M12 13v5.5M9.25 15.75h5.5"/></svg><span data-i="nProd">منتجاتنا</span></a>
+   <a href="#camel" data-v="camel" class="bag"><svg class="camel-ic" viewBox="0 0 48 40" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="22.5" rx="11" ry="5.5" stroke="none"/><path d="M11 20c1-6 5-9 8-9s5 3 6 6" stroke="none"/><path d="M28 21c3-2 5-6 7-10" fill="none" stroke-width="4"/><path d="M35 8.5c1.5-1.5 4-1.8 6.5-.6l1.8 1c.6.4.4 1.2-.3 1.3l-6 .8c-1 .1-2.3-.6-2-2.5z" stroke-width="1"/><path d="M27 26l4 4.5 3 6M26 26.5l-1.5 5 .5 5.5M13 25.5l-3.5 4-4 4.5M15 26.5l.5 5 1.5 5" fill="none" stroke-width="2.2"/><path d="M9.5 20.5l-1.5 2.5" fill="none" stroke-width="1.5"/><rect x="14.5" y="5" width="7" height="6.5" rx="1.2" stroke="none"/><rect x="15.8" y="0.8" width="4.4" height="3.6" rx="0.8" stroke="none"/><path d="M21.5 7.5l7-5" fill="none" stroke-width="1.3"/></svg><span data-i="nCamel">أدوية سباق الهجن</span></a>
+   <a href="#cart" data-v="cart" class="bag"><svg class="cart-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 7H6"/></svg><span data-i="nCart">حقيبة المشتريات</span><i id="bagN">0</i></a>
+   <a href="#contact" data-v="contact" class="bag"><svg class="cart-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1Z"/></svg><span data-i="nContact">تواصل معنا</span></a>
+  </nav>
+  <button id="lang" type="button">English</button>
+ </div>
+</header>
+
+<main>
+<div class="view" id="v-home">
+ <section class="hero">
+  <div class="w">
+   <div>
+    <h1 data-i="hTitle">الصفوة الدوائية</h1>
+    <p data-i="hSub">نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن بالطلب المسبق.</p>
+    <div class="cta">
+     <a class="btn btn-acc" href="#products" data-i="hCta1">منتجاتنا</a>
+     <a class="btn btn-ghost" href="#camel" data-i="hCta2">أدوية سباق الهجن</a>
+    </div>
+   </div>
+   <img class="mark" src="img/logo.webp" alt="شعار الصفوة الدوائية">
+  </div>
+ </section>
+ <section>
+  <div class="w about">
+   <div>
+    <h2 data-i="aTitle">من نحن</h2>
+    <p class="lead" data-i="aP1"></p>
+    <p class="lead" data-i="aP2"></p>
+   </div>
+   <div class="vals">
+    <div><h3 data-i="v1t"></h3><p data-i="v1p"></p></div>
+    <div><h3 data-i="v2t"></h3><p data-i="v2p"></p></div>
+    <div><h3 data-i="v3t"></h3><p data-i="v3p"></p></div>
+   </div>
+  </div>
+ </section>
+ <section class="alt">
+  <div class="w">
+   <h2 data-i="sTitle">خدماتنا</h2>
+   <div class="grid" id="svcGrid"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <div class="gates">
+    <a class="gate g1" href="#products"><h3 data-i="nProd">منتجاتنا</h3><p data-i="g1"></p></a>
+    <a class="gate g2" href="#camel"><h3 data-i="nCamel">أدوية سباق الهجن</h3><p data-i="g2"></p></a>
+    <a class="gate g3" href="#contact"><h3 data-i="nContact">تواصل معنا</h3><p data-i="g3"></p></a>
+   </div>
+  </div>
+ </section>
+ <section class="alt">
+  <div class="w"><h2 data-i="fTitle">أسئلة شائعة</h2><div id="faqList"></div></div>
+ </section>
+</div>
+
+<div class="view" id="v-products">
+ <div class="band"><div class="w"><h1 data-i="nProd">منتجاتنا</h1><p data-i="pSub"></p></div></div>
+ <section>
+  <div class="w">
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <div class="tools">
+    <input id="q" type="search" data-ph="pSearch" aria-label="Search">
+    <select id="cat" aria-label="Category"></select>
+   </div>
+   <p class="cinfo" id="cinfo"></p>
+   <div class="prods" id="prods"></div>
+   <div class="callout"><b data-i="pOrder">للطلب يمكنك التواصل معنا</b><a class="btn btn-acc" href="#contact" data-i="nContact">تواصل معنا</a></div>
+   <p class="note" data-i="pNote"></p>
+  </div>
+ </section>
+</div>
+
+<div class="view" id="v-item">
+ <section>
+  <div class="w"><a class="back" href="#products" data-i="back">← العودة إلى منتجاتنا</a><div id="item"></div></div>
+ </section>
+</div>
+
+<div class="view" id="v-camel">
+ <div class="band sand"><div class="w"><h1 data-i="nCamel">أدوية سباق الهجن</h1><p data-i="cmSub"></p></div></div>
+ <section>
+  <div class="w">
+   <div class="tools">
+    <input id="cq" type="search" data-ph="cmSearch" aria-label="Search">
+    <select id="csort" aria-label="Sort"></select>
+   </div>
+   <div class="shop" id="shop"></div>
+   <p class="note" data-i="cmNote"></p>
+  </div>
+ </section>
+</div>
+
+<div class="view" id="v-cart">
+ <div class="band"><div class="w"><h1 data-i="nCart">حقيبة المشتريات</h1><p data-i="ctSub"></p></div></div>
+ <section>
+  <div class="w cart">
+   <div id="lines"></div>
+   <form class="sum" id="sumForm" novalidate>
+    <div class="tot"><span data-i="ctTotal">الإجمالي</span><span id="tot"></span></div>
+    <label><span data-i="iName">الاسم</span><input id="oName" required autocomplete="name"></label>
+    <label><span data-i="iPhone">رقم الجوال</span><input id="oPhone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    <label><span data-i="ctNotes">ملاحظات</span><textarea id="oNotes" style="min-height:70px"></textarea></label>
+    <button class="btn-wa" type="submit" data-i="ctSend">إرسال الطلب على واتساب</button>
+    <div class="msg" id="oMsg" role="status"><span></span> <a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-i="iOpen">فتح واتساب</a></div>
+   </form>
+  </div>
+ </section>
+</div>
+
+<div class="view" id="v-contact">
+ <div class="band"><div class="w"><h1 data-i="nContact">تواصل معنا</h1><p data-i="cSub"></p></div></div>
+ <section>
+  <div class="w two">
+   <div class="ci">
+    <a class="wa-link" href="#" target="_blank" rel="noopener">
+     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+     <span><small data-i="ciWa">واتساب</small><b id="waShow"></b></span>
+    </a>
+    <a id="phLink" href="tel:+96894949706"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1Z"/></svg>
+     <span><small data-i="ciPhone">الهاتف</small><b dir="ltr" id="phShow"></b></span></a>
+    <a href="mailto:ahmed.elmogy@alsafwa-vet.com"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5Z"/></svg>
+     <span><small data-i="ciMail">البريد الإلكتروني</small><b dir="ltr" id="mlShow"></b></span></a>
+    <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></svg>
+     <span><small data-i="ciAddr">العنوان</small><b data-i="addr"></b></span></div>
+    <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 10.4 3.5 2.1-.8 1.3L11 13V7h2Z"/></svg>
+     <span><small data-i="ciHours">مواعيد العمل</small><b data-i="hours"></b></span></div>
+   </div>
+   <form id="inquiry" novalidate>
+    <h3 data-i="iTitle">نموذج الاستفسارات</h3>
+    <div class="f2">
+     <label><span data-i="iName">الاسم</span><input id="fName" required autocomplete="name"></label>
+     <label><span data-i="iPhone">رقم الجوال</span><input id="fPhone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    </div>
+    <div class="f2">
+     <label><span data-i="iType">نوع العميل</span><select id="fType"></select></label>
+     <label><span data-i="iCity">الدولة / المدينة</span><input id="fCity"></label>
+    </div>
+    <label><span data-i="iMsg">استفسارك أو طلبك</span><textarea id="fMsg" required></textarea></label>
+    <button class="btn-wa" type="submit" data-i="iSend">إرسال الاستفسار</button>
+    <div class="msg" id="fMsgBox" role="status"><span></span> <a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-i="iOpen">فتح واتساب</a></div>
+   </form>
+  </div>
+ </section>
+</div>
+</main>
+
+<a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+
+<dialog id="dlg"></dialog>
+
+<footer>
+ <div class="w">
+  <span>© <span id="yr"></span> <span data-i="brand">الصفوة الدوائية</span>. <span data-i="fTag"></span></span>
+  <span class="fl"><a href="#products" data-i="nProd">منتجاتنا</a><a href="#camel" data-i="nCamel">أدوية سباق الهجن</a><a href="#contact" data-i="nContact">تواصل معنا</a></span>
+ </div>
+</footer>
+
+<script>
+{
+/* ================= EDIT HERE: settings ================= */
+const CONFIG = {
+  whatsappOrders: "971522757206",   // رقم واتساب استقبال طلبات الحقيبة (بالصيغة الدولية بدون +)
+  whatsappContact: "971522757206",  // رقم واتساب صفحة التواصل والاستفسارات
+  phone: "+968 9494 9706",
+  email: "ahmed.elmogy@alsafwa-vet.com",
+  currency: {ar:"دولار", en:"USD"}
+};
+
+/* Our products (catalogue only, no online ordering). img = file in img/ */
+const COMPANIES = [
+  { id:"beleka", name:{ar:"بيلكا – بيلاروسيا",en:"Beleka – Belarus"}, about:{ar:"شركة بيلكا (بيليكوتيخنيكا) من جمهورية بيلاروسيا، متخصصة في الأدوية البيطرية للماشية والخيول والإبل والحيوانات الأليفة.",en:"Beleka (Belekotechnika LLC) from the Republic of Belarus makes veterinary medicines for livestock, horses, camels and pets."},
+    products:[
+      {id:"eprimectin-1", n:"Eprimectin 1%", na:"إبريمكتين 1٪", cat:"para", img:"img/eprimectin-1.webp", band:"#7a4a12",
+       comp:{ar:"كل 1 مل يحتوي على 10 مجم إبرينومكتين",en:"Each 1 ml contains 10 mg eprinomectin"},
+       form:{ar:"محلول معقم للحقن تحت الجلد أو في العضل – 100 مل",en:"Sterile solution for subcutaneous or intramuscular injection – 100 ml"},
+       species:{ar:"أبقار، خيول، إبل، أغنام وماعز",en:"Cattle, horses, camels, sheep and goats"},
+       sp:{ar:"إبرينومكتين – حقن 100 مل",en:"Eprinomectin – 100 ml injection"},
+       adv:{ar:["واسع المدى: فعال ضد الديدان المعوية والرئوية والقراد والحشرات ويرقات النغف","حقنة واحدة فقط في العضل أو تحت الجلد","سريع المفعول: أعلى تركيز في الدم خلال 1.5 – 2 ساعة","يقضي على اليرقات وليس الطفيليات البالغة فقط","لا توجد مقاومة متبادلة مع مضادات الطفيليات الأخرى","آمن بالجرعات الموصى بها، ويمكن استخدام اللبن بدون فترة سحب"],
+            en:["Broad spectrum: gastrointestinal and lung nematodes, ticks, insects and botfly larvae","A single intramuscular or subcutaneous injection","Acts quickly: peak plasma level in 1.5–2 hours","Destroys larvae as well as adult parasites","No cross-resistance with other antiparasitics","Safe at recommended doses; zero milk withdrawal"]},
+       ind:{ar:"علاج ووقاية من الديدان الرئوية والمعوية، النغف، الجرب الساركوبتي والصدفي، القمل، والديموديكس في الأبقار والخيول والإبل والأغنام والماعز. يمكن تكرار الجرعة بعد 14 يومًا على الأقل عند الحاجة.",
+            en:"Treatment and prevention of lung and gastrointestinal nematodes, hypodermatosis, sarcoptic and psoroptic mange, lice and demodicosis in cattle, horses, camels, sheep and goats. Repeat no earlier than 14 days if needed."},
+       dose:[[{ar:"أبقار، أغنام، ماعز، خيول، إبل",en:"Cattle, sheep, goats, horses, camels"},{ar:"1 مل لكل 50 كجم من وزن الجسم",en:"1 ml per 50 kg body weight"}]]},
+      {id:"vetacef-50", n:"Vetacef 50", na:"فيتاسيف 50", cat:"abx", img:"img/vetacef-50.webp", band:"#c2185b",
+       comp:{ar:"كل 1 مل يحتوي على 50 مجم سيفتيوفور هيدروكلوريد",en:"Each 1 ml contains 50 mg ceftiofur hydrochloride"},
+       form:{ar:"معلّق معقم للحقن في العضل أو تحت الجلد – 100 مل",en:"Sterile suspension for intramuscular or subcutaneous injection – 100 ml"},
+       species:{ar:"أبقار، خيول، إبل، أغنام وماعز، كلاب وقطط",en:"Cattle, horses, camels, sheep and goats, dogs and cats"},
+       sp:{ar:"سيفتيوفور – معلّق حقن 100 مل",en:"Ceftiofur – 100 ml injectable suspension"},
+       adv:{ar:["مضاد حيوي واسع المدى قاتل للبكتيريا، وتظهر النتائج من أول يوم","فعال ضد البكتيريا الموجبة والسالبة لصبغة جرام ومنها المنتجة لإنزيم البيتالاكتاماز","يتحول لمادة نشطة (ديسفيوريل سيفتيوفور) تبقى فعالة حتى في الأنسجة المتنكرزة","إتاحة حيوية تقارب 100% بعد الحقن في العضل","آمن أثناء الحمل والرضاعة، ويمكن استخدام اللبن فورًا"],
+            en:["Broad-spectrum bactericidal antibiotic with results from the first day","Active against gram-positive and gram-negative bacteria, including β-lactamase producers","Active metabolite (desfuroylceftiofur) stays effective even in necrotic tissue","Bioavailability close to 100% after intramuscular injection","Safe in pregnancy and lactation; zero milk withdrawal"]},
+       ind:{ar:"أمراض الجهاز التنفسي والهضمي، التسمم الدموي، التهاب البريتون، التهاب الكلى، التهاب المفاصل، الجروح، التهاب الرحم بعد الولادة، التهاب الضرع، والنكروباسيلوسيس.",
+            en:"Respiratory and digestive diseases, sepsis, peritonitis, pyelonephritis, arthritis, wounds, postpartum endometritis, metritis, mastitis and necrobacillosis."},
+       dose:[[{ar:"أبقار",en:"Cattle"},{ar:"1 مل لكل 50 كجم (بحد أقصى 15 مل في موضع الحقن)",en:"1 ml per 50 kg (max. 15 ml per site)"}],[{ar:"خيول",en:"Horses"},{ar:"1 مل لكل 25 كجم",en:"1 ml per 25 kg"}],[{ar:"إبل",en:"Camels"},{ar:"1 مل لكل 25 – 50 كجم",en:"1 ml per 25–50 kg"}],[{ar:"عجول، أغنام، ماعز",en:"Calves, sheep, goats"},{ar:"0.3 مل لكل 10 كجم (بحد أقصى 5 مل في موضع الحقن)",en:"0.3 ml per 10 kg (max. 5 ml per site)"}],[{ar:"كلاب وقطط",en:"Dogs and cats"},{ar:"0.3 مل لكل 5 كجم (بحد أقصى 5 مل في موضع الحقن)",en:"0.3 ml per 5 kg (max. 5 ml per site)"}]]},
+      {id:"vetacef-200", n:"Vetacef 200", na:"فيتاسيف 200", cat:"abx", img:"img/vetacef-200.webp", band:"#c2185b",
+       comp:{ar:"كل 1 مل يحتوي على 200 مجم سيفتيوفور (حمض حر)",en:"Each 1 ml contains 200 mg ceftiofur (as free acid)"},
+       form:{ar:"معلّق معقم طويل المفعول للحقن في العضل أو تحت الجلد – 100 مل",en:"Long-acting sterile suspension for intramuscular or subcutaneous injection – 100 ml"},
+       species:{ar:"أبقار، خيول، إبل",en:"Cattle, horses, camels"},
+       sp:{ar:"سيفتيوفور طويل المفعول – حقنة واحدة لمدة 7 أيام",en:"Long-acting ceftiofur – one injection for 7 days"},
+       adv:{ar:["مفعول ممتد: تركيز علاجي في الدم لمدة 7 أيام على الأقل من حقنة واحدة","امتصاص سريع: أعلى تركيز في الأبقار خلال 12 ساعة","جرعة واحدة تقلل الإجهاد على الحيوان وعدد مرات العلاج","تركيزات عالية في الرحم والمرارة والعظام والمفاصل والجهاز التنفسي","آمن أثناء الحمل والرضاعة، ويمكن استخدام اللبن بدون فترة سحب"],
+            en:["Prolonged action: therapeutic plasma levels for at least 7 days from one injection","Rapidly absorbed: peak levels in cattle within 12 hours","A single dose reduces stress on the animal and the number of treatments","High concentrations in the endometrium, gallbladder, bones, joints and respiratory tract","Safe in pregnancy and lactation; zero milk withdrawal"]},
+       ind:{ar:"الأمراض البكتيرية للجهاز التنفسي والهضمي والبولي التناسلي، التسمم الدموي، التهاب البريتون، التهاب الكلى، التهاب المفاصل المتعدد، الجروح، التهاب الرحم بعد الولادة، التهاب الضرع، والنكروباسيلوسيس.",
+            en:"Bacterial infections of the respiratory, digestive and urogenital systems, sepsis, peritonitis, pyelonephritis, polyarthritis, polyserositis, wounds, postpartum endometritis, metritis, mastitis and necrobacillosis."},
+       dose:[[{ar:"أبقار",en:"Cattle"},{ar:"1 مل لكل 30 كجم من وزن الجسم",en:"1 ml per 30 kg body weight"}],[{ar:"خيول",en:"Horses"},{ar:"1 مل لكل 30 كجم جرعة واحدة، ويمكن تكرارها بعد 4 أيام عند الحاجة",en:"1 ml per 30 kg, single dose; repeat after 4 days if needed"}],[{ar:"إبل",en:"Camels"},{ar:"1 مل لكل 30 كجم جرعة واحدة، ويمكن تكرارها بعد 7 أيام عند الحاجة",en:"1 ml per 30 kg, single dose; repeat after 7 days if needed"}]]},
+      {id:"fertadin", n:"Fertadin", na:"فيرتادين", cat:"hor", img:"img/fertadin.webp", band:"#0f7a6e",
+       comp:{ar:"كل 1 مل يحتوي على 0.25 مجم كلوبروستينول",en:"Each 1 ml contains 0.25 mg cloprostenol"},
+       form:{ar:"محلول للحقن في العضل – 10 مل",en:"Solution for intramuscular injection – 10 ml"},
+       species:{ar:"أبقار، خيول، إبل",en:"Cattle, horses, camels"},
+       sp:{ar:"كلوبروستينول (بروستاجلاندين) – 10 مل",en:"Cloprostenol (prostaglandin) – 10 ml"},
+       adv:{ar:["نظير صناعي للبروستاجلاندين إف 2 ألفا يحلل الجسم الأصفر والجسم الأصفر المستديم","ينظم وظيفة المبايض ويحفز نضج البويضات والشياع","يحفز انقباض عضلات الرحم","اللبن مسموح باستخدامه بدون قيود، والذبح بعد 24 ساعة من آخر جرعة"],
+            en:["Synthetic analogue of prostaglandin F2α; luteolytic on the corpus luteum and persistent corpus luteum","Normalises ovarian function and induces follicle ovulation and estrus","Stimulates uterine smooth muscle contraction","Milk usable without restriction; slaughter 24 hours after use"]},
+       ind:{ar:"تنظيم التناسل وتزامن الشياع، علاج الجسم الأصفر المستديم، أكياس المبايض الصفراء والحويصلية، خمول المبايض (الشياع الصامت)، تأخر انقباض الرحم، التهاب الرحم، تحريض الولادة وإنهاء الحمل.",
+            en:"Reproductive regulation and estrus synchronisation, persistent corpus luteum, luteal and follicular ovarian cysts, ovarian hypofunction (silent heat), uterine subinvolution, endometritis, induction of parturition and termination of pregnancy."},
+       dose:[[{ar:"أبقار",en:"Cattle"},{ar:"2 مل في العضل (لتزامن الشياع: جرعتان بفاصل 10 – 11 يومًا)",en:"2 ml IM (for estrus synchronisation: two doses 10–11 days apart)"}],[{ar:"خيول",en:"Horses"},{ar:"2 مل في العضل",en:"2 ml IM"}],[{ar:"إبل",en:"Camels"},{ar:"2 مل في العضل",en:"2 ml IM"}]]},
+      {id:"gonadin", n:"Gonadin", na:"جونادين", cat:"hor", img:"img/gonadin.webp", band:"#0f7a6e",
+       comp:{ar:"كل 1 مل يحتوي على 0.0524 مجم جونادوريلين أسيتات (تعادل 0.050 مجم جونادوريلين)",en:"Each 1 ml contains 0.0524 mg gonadorelin acetate (equivalent to 0.050 mg gonadorelin)"},
+       form:{ar:"محلول للحقن في العضل أو تحت الجلد – 10 مل",en:"Solution for intramuscular or subcutaneous injection – 10 ml"},
+       species:{ar:"أبقار، خيول، إبل، كلاب، أرانب",en:"Cattle, horses, camels, dogs, rabbits"},
+       sp:{ar:"جونادوريلين (الهرمون المحرر لمنشطات الغدد التناسلية) – 10 مل",en:"Gonadorelin (GnRH) – 10 ml"},
+       adv:{ar:["يحفز التبويض وتزامن الشياع ووظيفة التناسل من كورس واحد","آمن: عمر النصف 8 – 10 دقائق ويخرج حتى 90% منه في البول","متعدد الاستخدامات: أبقار، خيول، إبل، كلاب، أرانب","تأثير تآزري مع الهرمون المنبه للحويصلات","يزيد معدل الإخصاب وعدد المواليد"],
+            en:["Induces ovulation, synchronises estrus and stimulates reproduction within a single course","Safe: half-life of 8–10 minutes, up to 90% excreted in urine","Versatile: cattle, horses, camels, dogs and rabbits","Synergistic with follicle-stimulating hormone (FSH)","Raises conception rate and litter size"]},
+       ind:{ar:"الأبقار: تحفيز التبويض في نقص الهرمون المنشط للجسم الأصفر، تزامن التبويض، وتنشيط المبايض بعد الولادة. الخيول: أكياس المبايض الحويصلية واضطرابات الدورة وتحفيز التبويض. الكلاب: تحفيز التبويض، وعلاج الخصية المعلقة وتحفيز تكوين الحيوانات المنوية في الذكور. الأرانب: تحفيز التبويض وزيادة عدد المواليد.",
+            en:"Cattle: ovulation induction in LH deficiency, ovulation synchronisation, postpartum ovarian stimulation. Horses: follicular ovarian cysts, cycle disorders, ovulation induction. Dogs: ovulation and litter size in bitches; cryptorchidism, spermatogenesis and libido in males. Rabbits: ovulation and litter size."},
+       dose:[[{ar:"خيول، أبقار، إبل",en:"Horses, cattle, camels"},{ar:"2 مل للحيوان",en:"2 ml per animal"}],[{ar:"كلاب",en:"Dogs"},{ar:"0.5 – 1 مل",en:"0.5–1 ml"}],[{ar:"أرانب",en:"Rabbits"},{ar:"0.2 مل",en:"0.2 ml"}]]}
+    ]},
+  { id:"visagrico", name:{ar:"فيزاجريكو – فيتنام",en:"Visagrico – Vietnam"}, about:{ar:"شركة فيزاجريكو من فيتنام، تنتج أدوية بيطرية وفق معايير التصنيع والتخزين والجودة الدولية.",en:"Visagrico from Vietnam makes veterinary medicines to GMP – GLP – GSP standards."},
+    products:[
+      {id:"cefaxone-plus", n:"Cefaxone Plus", na:"سيفاكسون بلس", cat:"abx", img:"img/visagrico-cefaxone-box.webp",
+       sp:{ar:"سيفترياكسون + سولباكتام – بودرة للحقن مع مذيب",en:"Ceftriaxone + sulbactam – powder for injection with diluent"},
+       use:{ar:"علاج أمراض الجهاز التنفسي والتهاب المفاصل",en:"Treatment of respiratory diseases and arthritis"},
+       comp:{ar:"كل 1 جم يحتوي على: سيفترياكسون صوديوم 670 مجم، سولباكتام صوديوم 330 مجم",en:"Each 1 g contains: ceftriaxone sodium 670 mg, sulbactam sodium 330 mg"},
+       form:{ar:"بودرة معقمة للحقن – 7.5 جم مع مذيب معقم",en:"Sterile powder for injection – 7.5 g with sterile diluent"},
+       species:{ar:"أبقار، أغنام، ماعز، دواجن",en:"Cattle, sheep, goats, poultry"},
+       ind:{ar:"علاج التهاب الضرع الإكلينيكي وتحت الإكلينيكي، عدوى الجهاز التنفسي والجهاز البولي التناسلي والجهاز الهضمي، عدوى العظام والمفاصل، عدوى الجلد والأنسجة الرخوة، والوقاية من العدوى البكتيرية الثانوية.",en:"Clinical and subclinical mastitis; respiratory, genito-urinary and gastro-intestinal infections; bone and joint infections; skin and soft tissue infections; prevention of secondary bacterial infection."},
+       dose:[[{ar:"الحيوانات",en:"Animals"},{ar:"1 مل لكل 20 كجم في العضل مرة يوميًا لمدة 3 – 5 أيام",en:"1 ml per 20 kg IM once daily for 3–5 days"}]],
+       notes:{ar:["تُذاب العبوة الواحدة بإضافة 100 مل من المذيب","يُرج جيدًا قبل الاستخدام","المحلول بعد التحضير يُستخدم خلال نفس اليوم"],en:["Reconstitute one vial with 100 ml solvent","Shake well before use","Use the reconstituted solution within the day"]},
+       wd:{ar:"اللحم: دواجن 7 أيام، أبقار وأغنام وماعز 28 يومًا. اللبن: 7 أيام.",en:"Meat: poultry 7 days; cattle, goats, sheep 28 days. Milk: 7 days."}},
+      {id:"dorasite", n:"Dorasite", na:"دوراسايت", cat:"para", img:"img/visagrico-dorasite-box.webp",
+       sp:{ar:"دورامكتين 1% – حقن 50 مل",en:"Doramectin 1% – 50 ml injection"},
+       use:{ar:"علاج ومكافحة الطفيليات الداخلية والخارجية",en:"Treatment and control of internal and external parasites"},
+       comp:{ar:"كل 1 مل يحتوي على 10 مجم دورامكتين",en:"Each 1 ml contains 10 mg doramectin"},
+       form:{ar:"محلول للحقن تحت الجلد أو في العضل – 50 مل",en:"Solution for subcutaneous or intramuscular injection – 50 ml"},
+       species:{ar:"أبقار، إبل، أغنام، ماعز",en:"Cattle, camels, sheep, goats"},
+       ind:{ar:"علاج ومكافحة الديدان الأسطوانية المعوية، ديدان العين، الديدان الرئوية، ديدان الكلى، القمل الماص، حلم الجرب، النغف، والقراد.",en:"Treatment and control of gastrointestinal roundworms, eye worms, twisted worms, lungworms, kidney worms, sucking lice, mange mites, maggots, scabies, blood-sucking parasites and ticks."},
+       dose:[[{ar:"أبقار وإبل",en:"Cattle, camels"},{ar:"1 مل لكل 50 كجم من وزن الجسم",en:"1 ml per 50 kg body weight"}],[{ar:"أغنام وماعز",en:"Goats, sheep"},{ar:"1 مل لكل 33 كجم من وزن الجسم",en:"1 ml per 33 kg body weight"}]],
+       wd:{ar:"اللحم: 35 يومًا.",en:"Meat: 35 days."}},
+      {id:"doxiject", n:"Doxiject", na:"دوكسيجكت", cat:"abx", img:"img/visagrico-doxiject-box.webp",
+       sp:{ar:"دوكسيسيكلين 20% – حقن 100 مل",en:"Doxycycline 20% – 100 ml injection"},
+       use:{ar:"علاج الالتهاب الرئوي وضيق التنفس",en:"Treatment of pneumonia and asthma"},
+       comp:{ar:"كل 1 مل يحتوي على 200 مجم دوكسيسيكلين هيكلات",en:"Each 1 ml contains 200 mg doxycycline hyclate"},
+       form:{ar:"محلول للحقن العميق في العضل – 100 مل",en:"Solution for deep intramuscular injection – 100 ml"},
+       species:{ar:"أبقار، أغنام، ماعز",en:"Cattle, sheep, goats"},
+       ind:{ar:"علاج الإسهال، السالمونيلا، الباراتيفويد، الباستريلا، التهاب الحنجرة والقصبة الهوائية، والالتهاب الرئوي.",en:"Diarrhoea, salmonellosis, paratyphoid, pasteurellosis, laryngotracheitis and pneumonia."},
+       dose:[[{ar:"أبقار، أغنام، ماعز",en:"Cattle, goats, sheep"},{ar:"1 مل لكل 10 كجم جرعة واحدة",en:"1 ml per 10 kg, single dose"}]],
+       wd:{ar:"اللحم: 21 يومًا.",en:"Meat: 21 days."},
+       ci:{ar:["لا يُستخدم في الحيوانات الحساسة للتتراسيكلين","لا يُستخدم في الحيوانات الحوامل أو المرضعة","لا يُستخدم في حالات ضعف وظائف الكبد أو الكلى"],en:["Not for animals hypersensitive to tetracycline","Not for pregnant or lactating animals","Not for animals with impaired liver or kidney function"]}},
+      {id:"energy-5", n:"Energy 5", na:"إنرجي 5", cat:"vit", img:"img/visagrico-energy-box.webp",
+       sp:{ar:"أدينوسين ثلاثي الفوسفات + فيتامين ب12 + سيلينيوم – حقن 50 مل",en:"ATP + vitamin B12 + selenium – 50 ml injection"},
+       use:{ar:"علاج اضطرابات العضلات والإجهاد وفترة النقاهة",en:"Treatment of muscle disorders, fatigue and convalescence"},
+       comp:{ar:"كل 1 مل يحتوي على: أدينوسين ثلاثي الفوسفات 2 مجم، فيتامين ب12 250 ميكروجرام، سيلينيت الصوديوم 500 ميكروجرام، أسبارتات البوتاسيوم 10 مجم، أسبارتات الماغنسيوم 15 مجم",en:"Each 1 ml contains: ATP 2 mg, vitamin B12 250 mcg, sodium selenite 500 mcg, potassium aspartate 10 mg, magnesium aspartate 15 mg"},
+       form:{ar:"محلول للحقن في العضل أو تحت الجلد – 50 مل",en:"Solution for intramuscular or subcutaneous injection – 50 ml"},
+       species:{ar:"خيول، إبل، أبقار، أغنام، ماعز، عجول، كلاب، قطط، دواجن",en:"Horses, camels, cattle, sheep, goats, calves, dogs, cats, poultry"},
+       ind:{ar:"حماية وعلاج اضطرابات العضلات، الوقاية من الإجهاد والتعب أثناء نقل الخيول والإبل لمسافات طويلة، علاج نقص السيلينيوم، وحماية العضلات والقلب والرئة من آثار الإجهاد العضلي. يُستخدم لتجهيز الحيوانات للمنافسات: حقنة أسبوعيًا لمدة 2 – 3 أسابيع.",en:"Protection and treatment of muscle disorders; prevents fatigue and stress when transporting horses or camels long distances; treats selenium deficiency; protects skeletal muscle, heart and lungs from the effects of muscle fatigue. For preparing animals for competition: one injection a week for 2–3 weeks."},
+       dose:[[{ar:"أبقار، خيول، إبل",en:"Cattle, horses, camels"},{ar:"10 – 20 مل للرأس يوميًا",en:"10–20 ml per head per day"}],[{ar:"أغنام، ماعز، عجول",en:"Sheep, goats, calves"},{ar:"5 – 10 مل للرأس يوميًا",en:"5–10 ml per head per day"}],[{ar:"كلاب وقطط",en:"Dogs, cats"},{ar:"2 – 5 مل للرأس يوميًا",en:"2–5 ml per head per day"}],[{ar:"دواجن",en:"Poultry"},{ar:"0.5 مل للطائر يوميًا",en:"0.5 ml per bird per day"}]]},
+      {id:"eprinosite", n:"Eprinosite", na:"إبرينوسايت", cat:"para", img:"img/visagrico-eprinosit-box.webp",
+       sp:{ar:"إبرينومكتين 2% – حقن 50 مل",en:"Eprinomectin 2% – 50 ml injection"},
+       use:{ar:"علاج خاص للطفيليات الداخلية والخارجية",en:"Special treatment of internal and external parasites"},
+       comp:{ar:"كل 1 مل يحتوي على 20 مجم إبرينومكتين",en:"Each 1 ml contains 20 mg eprinomectin"},
+       form:{ar:"محلول للحقن تحت الجلد – 50 مل",en:"Solution for subcutaneous injection – 50 ml"},
+       species:{ar:"أبقار، أغنام، ماعز",en:"Cattle, sheep, goats"},
+       ind:{ar:"علاج الطفيليات الداخلية (الديدان الأسطوانية المعوية والديدان الرئوية) والطفيليات الخارجية (القمل الماص، ذباب القرن، حلم الجرب).",en:"Internal parasites (gastrointestinal roundworms, lungworms) and external parasites (sucking lice, horn flies, mange mites)."},
+       dose:[[{ar:"الجرعة العامة",en:"General dose"},{ar:"1 مل لكل 100 كجم تحت الجلد جرعة واحدة",en:"1 ml per 100 kg SC, single dose"}]],
+       wd:{ar:"اللحم: 63 يومًا. اللبن: بدون فترة سحب.",en:"Meat: 63 days. Milk: zero hours."}},
+      {id:"masa-dex-cream", n:"Masa-Dex Cream", na:"ماسا ديكس كريم", cat:"top", img:"img/visagrico-masa-dex-box.webp",
+       sp:{ar:"كريم موضعي مضاد للالتهاب – 180 جم",en:"Anti-inflammatory topical cream – 180 g"},
+       use:{ar:"مهدئ ومطهر، مضاد للميكروبات ومضاد للالتهاب",en:"Soothing and purifying, antimicrobial and anti-inflammatory"},
+       comp:{ar:"كل 100 جم يحتوي على: ديكساميثازون صوديوم فوسفات 4000 ميكروجرام، بريدنيزولون 4000 ميكروجرام، ميثيل ساليسيلات 1000 مجم، كافور 1500 مجم، ثنائي ميثيل السلفوكسيد 10000 مجم، وزيت التامانو",en:"Each 100 g contains: dexamethasone sodium phosphate 4,000 mcg, prednisolone 4,000 mcg, methyl salicylate 1,000 mg, camphor 1,500 mg, DMSO 10,000 mg, with tamanu oil"},
+       form:{ar:"كريم موضعي للاستعمال الخارجي – 180 جم",en:"Topical cream for external use – 180 g"},
+       ind:{ar:"التهاب الضرع الحاد، آلام العضلات، الخلع، التهاب المفاصل، والحالات الالتهابية والإصابات الناتجة عن المجهود الزائد. زيت التامانو يساعد في تخفيف التهابات الجلد والروماتيزم والجروح والندبات وشد العضلات والالتواء.",en:"Acute mastitis, myalgia, luxations, arthritis, inflammatory conditions and trauma from over-exercise. Tamanu oil helps relieve skin infection, rheumatism, wounds, scars, pulled muscles and sprains."}},
+      {id:"mega-amino", n:"Mega Amino", na:"ميجا أمينو", cat:"vit", img:"img/visagrico-mega-amino-box.webp",
+       sp:{ar:"أحماض أمينية + فيتامينات + أملاح – 500 مل",en:"Amino acids + vitamins + electrolytes – 500 ml"},
+       use:{ar:"يقلل الجفاف ويعوض الأملاح المفقودة",en:"Reduces dehydration and replaces lost electrolytes"},
+       comp:{ar:"تركيبة متكاملة لكل 1 مل: فيتامينات ب (ب1، ب2، ب6، ب12، نيكوتيناميد، ب5)، أملاح (كلوريد الكالسيوم، كبريتات الماغنسيوم، كلوريد البوتاسيوم)، دكستروز 50 مجم، و14 حمضًا أمينيًا منها الأرجينين والليسين والميثيونين والليوسين والفالين",en:"Per 1 ml: B vitamins (B1, B2, B6, B12, nicotinamide, B5), electrolytes (calcium chloride, magnesium sulfate, potassium chloride), dextrose 50 mg and 14 amino acids including arginine, lysine, methionine, leucine and valine"},
+       form:{ar:"محلول للحقن – 500 مل",en:"Injectable solution – 500 ml"},
+       species:{ar:"أبقار، خيول، مهور، عجول، كلاب، قطط، كتاكيت عمر يوم",en:"Cattle, horses, foals, calves, dogs, cats, day-old chicks"},
+       ind:{ar:"علاج داعم في حالات فقدان السوائل، اختلال توازن الأملاح، ونقص البروتين في الدم.",en:"Supportive maintenance therapy in fluid loss, electrolyte imbalance and hypoproteinaemia."},
+       dose:[[{ar:"أبقار وخيول",en:"Cattle, horses"},{ar:"100 مل لكل 50 كجم (الأبقار تحت الجلد، الخيول في الوريد ببطء)",en:"100 ml per 50 kg (cattle SC; horses slow IV)"}],[{ar:"مهور وعجول",en:"Foals, calves"},{ar:"30 مل لكل 5 كجم",en:"30 ml per 5 kg"}],[{ar:"كلاب وقطط",en:"Dogs, cats"},{ar:"50 مل لكل 5 كجم تحت الجلد",en:"50 ml per 5 kg SC"}],[{ar:"كتاكيت عمر يوم",en:"Day-old chicks"},{ar:"0.5 – 1 مل للكتكوت تحت الجلد",en:"0.5–1 ml per chick SC"}]],
+       wd:{ar:"لا توجد فترة سحب.",en:"None."}},
+      {id:"mox-clav", n:"Mox-Clav", na:"موكس كلاف", cat:"abx", img:"img/visagrico-mox-clav-box.webp",
+       sp:{ar:"أموكسيسيلين + كلافولانات – معلّق حقن 50 مل",en:"Amoxicillin + clavulanate – 50 ml injectable suspension"},
+       use:{ar:"علاج خاص للعدوى البكتيرية",en:"Special treatment of infections"},
+       comp:{ar:"كل 1 مل يحتوي على: أموكسيسيلين ترايهيدرات 140 مجم، كلافولانات البوتاسيوم 35 مجم",en:"Each 1 ml contains: amoxicillin trihydrate 140 mg, potassium clavulanate 35 mg"},
+       form:{ar:"معلّق للحقن في العضل – 50 مل",en:"Suspension for intramuscular injection – 50 ml"},
+       species:{ar:"إبل، أبقار، أغنام، ماعز",en:"Camels, cattle, sheep, goats"},
+       ind:{ar:"عدوى الجهاز التنفسي، عدوى الأنسجة الرخوة، الباستريلا، التهاب الرحم، التهاب الضرع، عدوى المسالك البولية، والعدوى الجلدية.",en:"Respiratory infections, soft tissue infections, pasteurellosis, metritis, mastitis, urinary tract and skin infections."},
+       dose:[[{ar:"إبل، أبقار، أغنام، ماعز",en:"Camels, cattle, goats, sheep"},{ar:"1 مل لكل 20 كجم في العضل يوميًا لمدة 3 – 5 أيام",en:"1 ml per 20 kg IM daily for 3–5 days"}]],
+       notes:{ar:["يُرج جيدًا قبل الاستخدام"],en:["Shake the vial well before use"]},
+       wd:{ar:"اللحم: 42 يومًا. اللبن: 60 ساعة (الحلبة الخامسة عند الحلب مرتين يوميًا).",en:"Meat: 42 days. Milk: 60 hours (5th milking when milked twice daily)."},
+       ci:{ar:["لا يُستخدم في الأرانب والخنازير الغينية والهامستر والجربوع","يُستخدم بحذر في الحيوانات العاشبة الصغيرة جدًا","لا يُستخدم في الحيوانات الحساسة للمواد الفعالة"],en:["Not for rabbits, guinea pigs, hamsters or gerbils","Use with caution in other very small herbivores","Not for animals hypersensitive to the active ingredients"]}},
+      {id:"praver-paste", n:"Praver Paste", na:"برافر باست", cat:"para", img:"img/visagrico-praver.webp", wide:true,
+       sp:{ar:"إيفرمكتين + برازيكوانتيل – معجون فموي 30 جم",en:"Ivermectin + praziquantel – 30 g oral paste"},
+       use:{ar:"علاج الديدان الطفيلية في الخيول",en:"Treatment of parasitic worms in horses"},
+       comp:{ar:"كل 1 جم يحتوي على: إيفرمكتين 18.7 مجم، برازيكوانتيل 140.3 مجم",en:"Each 1 g contains: ivermectin 18.7 mg, praziquantel 140.3 mg"},
+       form:{ar:"معجون فموي في سرنجة معايرة – 30 جم",en:"Oral paste in a dosing syringe – 30 g"},
+       species:{ar:"خيول",en:"Horses"},
+       ind:{ar:"علاج الإصابة بالديدان الأسطوانية البالغة وغير البالغة، الديدان الرئوية، الديدان الشريطية، ويرقات النغف في الخيول.",en:"Adult and immature roundworms, lungworms, tapeworms and bots in horses."},
+       dose:[[{ar:"خيول",en:"Horses"},{ar:"1.07 جم لكل 100 كجم من وزن الجسم بالفم",en:"1.07 g per 100 kg body weight, orally"}]],
+       notes:{ar:["اضبط الحلقة على الجرعة المطلوبة، وضع فوهة السرنجة في فم الحيوان باتجاه مؤخرة اللسان، ثم ارفع الذقن لثوانٍ للتأكد من بلع الجرعة"],en:["Set the ring to the required dose, insert the nozzle towards the back of the tongue, then hold the chin up for a few seconds so the full dose is swallowed"]},
+       wd:{ar:"اللحم: 30 يومًا.",en:"Meat: 30 days."},
+       ci:{ar:["لا يُستخدم في الأفراس المنتجة للبن للاستهلاك الآدمي"],en:["Not for mares producing milk for human consumption"]}}
+    ]}
+];
+
+
+/* Camel racing medicines (pre-order shop). price is in CONFIG.currency */
+const CAMEL = [
+  {id:"chondartron", n:"Chondartron", na:"كوندارترون", img:"img/camel-chondartron.webp", status:"in", price:50,
+   pack:{ar:"محلول للحقن – 10 مل",en:"Solution for injection – 10 ml"}, origin:{ar:"روسيا",en:"Russia"},
+   sp:{ar:"كوندرويتين سلفات لعلاج المفاصل",en:"Chondroitin sulfate for joints"},
+   info:{ar:"للوقاية وعلاج أمراض المفاصل الحادة والمزمنة، ويدعم الغضاريف والمفاصل لدى هجن السباق.",en:"Prevention and treatment of acute and chronic joint diseases; supports cartilage and joints in racing camels."},
+   use:{ar:"1 مل لكل 100 كجم في العضل أو الوريد، ويُفضّل إعطاء أكثر من جرعة. الجرعة المثالية: مرة على الطول في العضل، ومرة على القصر في الوريد.",en:"1 ml per 100 kg IM or IV; more than one dose is recommended. Ideal regimen: one dose IM on the long run and one dose IV on the short run."}},
+  {id:"apitoxina", n:"Apitoxina 3x", na:"أبيتوكسينا 3x (سم النحل)", img:"img/camel-apitoxina-orig.webp", status:"in", price:50,
+   pack:{ar:"محلول للحقن – 10 مل",en:"Solution for injection – 10 ml"}, origin:{ar:"الأرجنتين",en:"Argentina"},
+   sp:{ar:"سم النحل – لتعزيز المناعة ورفع مستوى المطية",en:"Bee venom – immunity and condition booster"},
+   info:{ar:"قوة مضاعفة 3x: تركيز أعلى 3 مرات لنتائج أقوى. لتعزيز المناعة وتعديلها، ورفع مستوى المطية، وعلاج الأمراض الجلدية. تظهر النتيجة خلال أسبوع.",en:"Triple strength 3x: 3 times higher concentration for stronger results. Boosts and modulates immunity, raises the camel's condition, and treats skin diseases. Results show within a week."},
+   use:{ar:"1 مل يُخفف بمحلول ملحي ويُحقن في العضل. للسباقات يُفضّل الحقن قبل السباق بـ 72 ساعة.",en:"1 ml diluted in saline, injected intramuscularly. For races, preferably inject 72 hours before the race."}},
+  {id:"artrocon", n:"Artrocon", na:"أرتروكون", img:"img/camel-artrocon.webp", status:"in", price:50,
+   pack:{ar:"محلول للحقن – 25 مل",en:"Solution for injection – 25 ml"}, origin:{ar:"الأرجنتين",en:"Argentina"},
+   sp:{ar:"لتعزيز وتقوية وعلاج المفاصل",en:"Strengthens and treats joints"},
+   info:{ar:"كوندرويتين سلفات 16٪ لتعزيز وتقوية وعلاج المفاصل.",en:"16% chondroitin sulfate to strengthen, support and treat joints."},
+   use:{ar:"1 مل لكل 100 كجم من وزن الحيوان في العضل.",en:"1 ml per 100 kg body weight, intramuscularly."}},
+  {id:"air-max", n:"Air Max", na:"إير ماكس", img:"img/camel-air-max.webp", status:"pre", old:45,
+   pack:{ar:"محلول للحقن – 50 مل",en:"Solution for injection – 50 ml"}, origin:{ar:"الأرجنتين",en:"Argentina"},
+   sp:{ar:"طاقة ونَفَس قوي",en:"Energy and strong breathing"},
+   info:{ar:"طاقة ونَفَس قوي للهجن أثناء السباق.",en:"Energy and strong breathing for camels during the race."},
+   use:{ar:"يُعطى قبل السباق بـ 36 ساعة.",en:"Given 36 hours before the race."}},
+  {id:"prednivet", n:"Prednisolone 2.5%", na:"بريدنيزولون 2.5٪", img:"img/camel-prednivet.webp", status:"pre", old:85,
+   pack:{ar:"محلول للحقن في العضل – 50 مل",en:"Solution for intramuscular injection – 50 ml"}, origin:{ar:"روسيا",en:"Russia"},
+   sp:{ar:"بريدنيزولون 2.5٪ غير مستحلب – نتائج قوية جدًا",en:"Prednisolone 2.5%, non-emulsified – very strong results"},
+   info:{ar:"بريدنيزولون 2.5٪ غير مستحلب (كل 1 مل يحتوي على 25 مجم بريدنيزولون صوديوم فوسفات). كورتيكوستيرويد مضاد للالتهاب والحساسية، بنتائج قوية جدًا.",en:"Non-emulsified prednisolone 2.5% (each 1 ml contains 25 mg prednisolone sodium phosphate). An anti-inflammatory, anti-allergic corticosteroid with very strong results."},
+   use:{ar:"حقن في العضل حسب إرشادات الطبيب البيطري",en:"Intramuscular injection as directed by a veterinarian"}}
+];
+/* ======================================================= */
+
+const CATS = {all:{ar:"كل الأصناف",en:"All categories"},abx:{ar:"مضادات حيوية",en:"Antibiotics"},vit:{ar:"فيتامينات ومعادن",en:"Vitamins & minerals"},para:{ar:"مضادات طفيليات",en:"Antiparasitics"},dis:{ar:"مطهرات",en:"Disinfectants"},feed:{ar:"إضافات أعلاف",en:"Feed additives"},hor:{ar:"هرمونات وتناسليات",en:"Hormones & reproduction"},top:{ar:"مستحضرات موضعية",en:"Topical"},other:{ar:"أخرى",en:"Other"}};
+const SVC = [
+ {i:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>', t:{ar:"توزيع وتوصيل",en:"Distribution & delivery"}, p:{ar:"توصيل الطلبات للعيادات والصيدليات والمزارع في عُمان والإمارات، والشحن لجميع دول الخليج مع الحفاظ على سلسلة التبريد.",en:"Delivery to clinics, pharmacies and farms in Oman and the UAE, and shipping to all GCC countries with the cold chain intact."}},
+ {i:'<path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/>', t:{ar:"أدوية بيطرية معتمدة",en:"Approved veterinary medicines"}, p:{ar:"مضادات حيوية، مضادات طفيليات، هرمونات تناسلية، فيتامينات ومقويات، ومستحضرات موضعية.",en:"Antibiotics, antiparasitics, reproductive hormones, vitamins and tonics, and topical products."}},
+ {i:'<path d="M4 20c2-6 5-9 8-9s4 2 6 2 2-3 2-3M8 20v-5M16 20v-6"/><circle cx="19" cy="6" r="2"/>', t:{ar:"أدوية سباق الهجن",en:"Camel racing medicines"}, p:{ar:"مكملات وأدوية الهجن بالطلب المسبق.",en:"Camel supplements and medicines on pre-order."}},
+ {i:'<path d="M4 20c0-4 4-6 8-6s8 2 8 6"/><circle cx="12" cy="8" r="4"/>', t:{ar:"استشارات بيطرية",en:"Veterinary advice"}, p:{ar:"أطباء بيطريون يساعدونك في اختيار العلاج المناسب.",en:"Vets who help you choose the right treatment."}}
+];
+const FAQ = [
+ {q:{ar:"كيف أطلب من منتجاتكم؟",en:"How do I order your products?"}, a:{ar:"للطلب من «منتجاتنا» تواصل معنا من صفحة التواصل. أما أدوية سباق الهجن فأضفها للحقيبة إذا كانت متاحة، أو أرسل طلبك على واتساب إذا كانت الكمية منتهية. وإذا كان لديك طلب خاص يمكنك إرساله لنا، وسنوفره لك في أسرع وقت.",en:"For our products, reach us from the contact page. For camel racing medicines, add them to the bag if they are available, or send your order on WhatsApp if the item is out of stock. If you have a special request, send it to us and we will get it for you as soon as possible."}},
+ {q:{ar:"ما المقصود بالطلب المسبق؟",en:"What does pre-order mean?"}, a:{ar:"تطلب منا الصنف غير المتوفر داخل الدولة، ونبلغك بسعره شاملًا الشحن ومدة التوصيل، ويتم تأكيد الطلب بدفع 50٪ من ثمن المنتج.",en:"You order an item that is not available in the country. We tell you its price including shipping and the delivery time, and the order is confirmed with a 50% payment of the product price."}},
+ {q:{ar:"أين تتواجدون، وهل تشحنون لدولتي؟",en:"Where are you based, and do you ship to my country?"}, a:{ar:"نتواجد في سلطنة عُمان والإمارات العربية المتحدة، ويمكننا الشحن إلى جميع دول الخليج: السعودية، الكويت، قطر، البحرين، عُمان والإمارات.",en:"We are in the Sultanate of Oman and the United Arab Emirates, and we can ship to all Gulf countries: Saudi Arabia, Kuwait, Qatar, Bahrain, Oman and the UAE."}},
+ {q:{ar:"هل توجد أسعار خاصة للجملة؟",en:"Do you offer wholesale prices?"}, a:{ar:"نعم، تتوفر أسعار خاصة للصيدليات البيطرية والمزارع والطلبات الكبيرة.",en:"Yes, pharmacies, farms and large orders get special prices."}},
+ {q:{ar:"هل المنتجات أصلية؟",en:"Are the products genuine?"}, a:{ar:"نعم، جميع منتجاتنا أصلية ومسجّلة، وتصلنا من الشركات المصنّعة مباشرة، ونحافظ على ظروف التخزين المناسبة.",en:"All products come directly from the manufacturers, are registered, and are stored properly."}}
+];
+
+const T = {
+ ar:{brand:"الصفوة الدوائية",nHome:"الرئيسية",nProd:"منتجاتنا",nCamel:"أدوية سباق الهجن",nPre:"بالطلب المسبق",nCart:"حقيبة المشتريات",nContact:"تواصل معنا",
+  hTitle:"الصفوة الدوائية",hSub:"نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن. متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونشحن إلى جميع دول الخليج.",hCta1:"منتجاتنا",hCta2:"أدوية سباق الهجن",
+  aTitle:"من نحن",aP1:"الصفوة الدوائية شركة متخصصة في توزيع الأدوية البيطرية والمستلزمات الصحية للحيوانات والدواجن. نعمل وكلاءً وموزعين لشركتي بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام)، ونحرص على وصول المنتج الأصلي بحالته المثالية لكل عملائنا.",aP2:"نخدم الأطباء البيطريين، والصيدليات البيطرية، ومزارع الماشية والدواجن، وملاك الهجن، ونقدّم الدعم الفني والمشورة في اختيار المنتج المناسب.",
+  v1t:"منتجات أصلية ومعتمدة",v1p:"كل منتجاتنا مسجّلة ومن شركات معتمدة، مع ضمان التخزين السليم.",v2t:"متواجدون في عُمان والإمارات",v2p:"متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونوفر الشحن إلى جميع دول مجلس التعاون الخليجي في أسرع وقت.",v3t:"دعم فني بيطري",v3p:"فريق من الأطباء البيطريين للرد على استفساراتك وترشيح البدائل المناسبة.",
+  sTitle:"خدماتنا",g1:"منتجات بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام).",g2:"اطلب مسبقًا وأضف الأصناف إلى حقيبتك.",g3:"بيانات التواصل ونموذج الاستفسارات.",fTitle:"أسئلة شائعة",
+  pSub:"منتجات الشركات التي نمثلها. اختر الشركة لعرض منتجاتها.",pSearch:"ابحث عن منتج أو مادة فعالة...",pOrder:"للطلب يمكنك التواصل معنا",pNote:"اضغط على أي منتج لعرض تفاصيله.",none:"لا توجد منتجات مطابقة لبحثك.",more:"عرض التفاصيل ←",back:"→ العودة إلى منتجاتنا",fComp:"التركيب",fForm:"الشكل الصيدلي والعبوة",fSpecies:"الحيوانات المستهدفة",fUse:"الاستخدام",hAdv:"مميزات المستحضر",hInd:"دواعي الاستعمال",hDose:"الجرعات حسب نوع الحيوان",hCi:"موانع الاستعمال",hWd:"فترة السحب",dSp:"نوع الحيوان",dDose:"الجرعة",vetNote:"يُستخدم تحت إشراف الطبيب البيطري.",soonInfo:"سيتم إضافة التركيب والجرعات والتفاصيل الكاملة لهذا المنتج قريبًا.",soon:"سيتم إضافة المنتجات قريبًا.",count:n=>`${n} منتج`,
+  cmSub:"أدوية ومكملات هجن السباق. أضف الأصناف المتوفرة إلى الحقيبة، أو اطلب الأصناف غير المتوفرة مسبقًا عبر واتساب.",cmSearch:"ابحث في أدوية الهجن...",cmNote:"الأسعار بالدولار الأمريكي. الأصناف المتوفرة تضاف إلى الحقيبة، وأصناف الطلب المسبق تُطلب عبر واتساب.",
+  sorts:{def:"الترتيب الافتراضي",lo:"السعر: من الأقل",hi:"السعر: من الأعلى"},pre:"بالطلب المسبق",inStock:"متوفر",oldPrice:"السعر السابق",askPrice:"السعر عند الطلب",preOrder:"اطلب مسبقًا",dOrigin:"بلد المنشأ",preNote:"هذا الصنف غير متوفر حاليًا داخل الدولة. أرسل طلبك وسنبلغك بالسعر شاملًا الشحن ومدة التوصيل، ويتم التأكيد بدفع 50٪ من ثمن المنتج.",preMsg:(n,pk)=>`السلام عليكم، أريد طلب مسبق لصنف:\n${n}\n${pk}\nأرجو إبلاغي بالسعر شامل الشحن ومدة التوصيل.`,add:"أضف للحقيبة",added:"تمت الإضافة ✓",det:"التفاصيل",
+  dPack:"العبوة",dUse:"الجرعة والاستخدام",dQty:"الكمية",close:"إغلاق",
+  ctSub:"راجع طلبك ثم أرسله على واتساب. سنتواصل معك لتأكيد الطلب وموعد التسليم.",ctEmpty:"حقيبتك فارغة.",ctBrowse:"تصفح أدوية سباق الهجن",ctTotal:"الإجمالي",ctNotes:"ملاحظات (اختياري)",ctSend:"إرسال الطلب على واتساب",remove:"حذف",
+  ctErr:"من فضلك اكتب الاسم ورقم الجوال.",ctReady:"تم تجهيز طلبك. اضغط لإرساله على واتساب:",
+  orderMsg:(lines,tot,n,p,no)=>`طلب جديد - أدوية سباق الهجن\n\n${lines}\n\nالإجمالي التقريبي: ${tot}\n\nالاسم: ${n}\nالجوال: ${p}${no?`\nملاحظات: ${no}`:""}`,
+  cSub:"يسعدنا تواصلك في أي وقت خلال ساعات العمل.",ciWa:"واتساب",ciPhone:"الهاتف",ciMail:"البريد الإلكتروني",ciAddr:"العنوان",addr:"سلطنة عُمان – جنوب الباطنة – بركاء",ciHours:"مواعيد العمل",hours:"السبت – الخميس، 9 ص – 6 م",
+  iTitle:"نموذج الاستفسارات",iName:"الاسم",iPhone:"رقم الجوال",iType:"نوع العميل",iCity:"الدولة / المدينة",iMsg:"استفسارك أو طلبك",iSend:"إرسال الاستفسار",iReady:"تم تجهيز رسالتك. اضغط لإرسالها على واتساب:",iOpen:"فتح واتساب",iErr:"من فضلك اكتب الاسم ورقم الجوال والاستفسار.",
+  types:["طبيب بيطري","صيدلية بيطرية","مزرعة","مالك هجن","تاجر / موزع","أخرى"],
+  inqMsg:(n,p,t,c,m)=>`استفسار جديد من الموقع\nالاسم: ${n}\nالجوال: ${p}\nنوع العميل: ${t}\nالمدينة: ${c||"-"}\n\n${m}`,
+  waMsg:"السلام عليكم، أريد الاستفسار عن منتجاتكم.",waTalk:"تحدث إلينا",fTag:"جميع الحقوق محفوظة",toggle:"English"},
+ en:{brand:"Alsafwa Pharmaceutical",nHome:"Home",nProd:"Our products",nCamel:"Camel racing medicines",nPre:"Pre-order",nCart:"Shopping bag",nContact:"Contact us",
+  hTitle:"Alsafwa Pharmaceutical",hSub:"We supply vets, farms and veterinary pharmacies with approved medicines and supplies from leading manufacturers, plus camel racing medicines and supplements. We operate in the Sultanate of Oman and the United Arab Emirates, and ship to all GCC countries.",hCta1:"Our products",hCta2:"Camel racing medicines",
+  aTitle:"About us",aP1:"Alsafwa Pharmaceutical specialises in distributing veterinary medicines and animal and poultry health supplies. We represent Beleka (Belarus) and Visagrico (Vietnam) and make sure every customer receives genuine products in perfect condition.",aP2:"We serve veterinarians, veterinary pharmacies, livestock and poultry farms and camel owners, and offer technical support in choosing the right product.",
+  v1t:"Genuine, approved products",v1p:"Every product is registered and comes from approved manufacturers, with proper storage.",v2t:"Based in Oman and the UAE",v2p:"We operate in the Sultanate of Oman and the United Arab Emirates, and ship quickly to all Gulf Cooperation Council countries.",v3t:"Veterinary support",v3p:"Our vets answer your questions and suggest suitable alternatives.",
+  sTitle:"Our services",g1:"Products from Beleka (Belarus) and Visagrico (Vietnam).",g2:"Pre-order and add items to your bag.",g3:"Contact details and the inquiry form.",fTitle:"Frequently asked questions",
+  pSub:"Products from the companies we represent. Choose a company to see its products.",pSearch:"Search a product or active ingredient...",pOrder:"To order, please contact us",pNote:"Tap any product to see its details.",none:"No products match your search.",more:"View details →",back:"← Back to our products",fComp:"Composition",fForm:"Form and pack",fSpecies:"Target species",fUse:"Use",hAdv:"Advantages",hInd:"Indications",hDose:"Dosage by animal species",hCi:"Contraindications",hWd:"Withdrawal period",dSp:"Animal species",dDose:"Dose",vetNote:"Use under veterinary supervision.",soonInfo:"Full composition, dosage and details for this product will be added soon.",soon:"Products will be added soon.",count:n=>`${n} products`,
+  cmSub:"Medicines and supplements for racing camels. Add in-stock items to your bag, or pre-order unavailable items on WhatsApp.",cmSearch:"Search camel medicines...",cmNote:"Prices are in US dollars. In-stock items go in the bag; pre-order items are ordered on WhatsApp.",
+  sorts:{def:"Default order",lo:"Price: low to high",hi:"Price: high to low"},pre:"Pre-order",inStock:"In stock",oldPrice:"Previous price",askPrice:"Price on request",preOrder:"Pre-order",dOrigin:"Origin",preNote:"This item is not currently available in the country. Send your order and we will tell you the price including shipping and the delivery time; the order is confirmed with a 50% payment.",preMsg:(n,pk)=>`Hello, I would like to pre-order:\n${n}\n${pk}\nPlease send me the price including shipping and the delivery time.`,add:"Add to bag",added:"Added ✓",det:"Details",
+  dPack:"Pack",dUse:"Dose and use",dQty:"Quantity",close:"Close",
+  ctSub:"Review your order, then send it on WhatsApp. We will contact you to confirm it and the delivery date.",ctEmpty:"Your bag is empty.",ctBrowse:"Browse camel racing medicines",ctTotal:"Total",ctNotes:"Notes (optional)",ctSend:"Send order on WhatsApp",remove:"Remove",
+  ctErr:"Please enter your name and mobile number.",ctReady:"Your order is ready. Tap to send it on WhatsApp:",
+  orderMsg:(lines,tot,n,p,no)=>`New order - camel racing medicines\n\n${lines}\n\nEstimated total: ${tot}\n\nName: ${n}\nMobile: ${p}${no?`\nNotes: ${no}`:""}`,
+  cSub:"We are happy to hear from you during working hours.",ciWa:"WhatsApp",ciPhone:"Phone",ciMail:"Email",ciAddr:"Address",addr:"Barka, South Al Batinah, Sultanate of Oman",ciHours:"Working hours",hours:"Saturday – Thursday, 9 am – 6 pm",
+  iTitle:"Inquiry form",iName:"Name",iPhone:"Mobile number",iType:"Customer type",iCity:"Country / city",iMsg:"Your inquiry or order",iSend:"Send inquiry",iReady:"Your message is ready. Tap to send it on WhatsApp:",iOpen:"Open WhatsApp",iErr:"Please enter your name, mobile number and inquiry.",
+  types:["Veterinarian","Veterinary pharmacy","Farm","Camel owner","Trader / distributor","Other"],
+  inqMsg:(n,p,t,c,m)=>`New inquiry from the website\nName: ${n}\nMobile: ${p}\nCustomer type: ${t}\nCity: ${c||"-"}\n\n${m}`,
+  waMsg:"Hello, I would like to ask about your products.",waTalk:"Chat with us",fTag:"All rights reserved",toggle:"العربية"}
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa = (num, msg) => `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+const VIEWS = ['home','products','camel','cart','contact'];
+let L = 'ar', comp = COMPANIES[0].id, cart = {}, dlgItem = null, dlgQty = 1;
+try { const s = localStorage.getItem('safwa-lang'); if (s === 'en' || s === 'ar') L = s; } catch(e) {}
+try { const c = JSON.parse(localStorage.getItem('safwa-cart') || '{}'); if (c && typeof c === 'object') cart = c; } catch(e) {}
+const save = () => { try { localStorage.setItem('safwa-cart', JSON.stringify(cart)); } catch(e) {} };
+const nm = p => L === 'ar' ? (p.na || p.n) : p.n;
+const money = v => `${v.toLocaleString('en-US')} ${CONFIG.currency[L]}`;
+const bottle = col => `<svg viewBox="0 0 100 140" aria-hidden="true"><rect x="34" y="4" width="32" height="16" rx="4" fill="${col}"/><rect x="39" y="19" width="22" height="12" fill="#d7e9e7"/><rect x="14" y="30" width="72" height="106" rx="16" fill="#fff" stroke="#00000014"/><rect x="14" y="62" width="72" height="44" fill="${col}"/><path d="M50 72v24M38 84h24" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>`;
+
+function route(){
+  let v = location.hash.slice(1), nav = v;
+  if (v.startsWith('p-') && findProduct(v.slice(2))) { renderItem(v.slice(2)); v = 'item'; nav = 'products'; }
+  else if (!VIEWS.includes(v)) v = nav = 'home';
+  [...VIEWS, 'item'].forEach(x => $('#v-' + x).classList.toggle('on', x === v));
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === nav));
+  window.scrollTo(0, 0);
+}
+
+function renderProducts(){
+  const t = T[L], c = COMPANIES.find(x => x.id === comp);
+  const q = $('#q').value.trim().toLowerCase(), k = $('#cat').value;
+  const list = c.products.filter(p => (k === 'all' || p.cat === k) && (!q || (p.n + ' ' + (p.na||'') + ' ' + p.sp.ar + ' ' + p.sp.en).toLowerCase().includes(q)));
+  $('#cinfo').textContent = c.about[L] + ' · ' + t.count(list.length);
+  $('#prods').innerHTML = list.length ? list.map(p => `<a class="p" href="#p-${p.id}"><div class="im"><img src="${p.img}" alt="${esc(nm(p))}" loading="lazy"></div><div class="tx"><span class="cat">${esc(CATS[p.cat][L])}</span><h3>${esc(nm(p))}</h3><span class="sp">${esc(p.sp[L])}</span><span class="more">${t.more}</span></div></a>`).join('') : `<p class="empty">${t.none}</p>`;
+}
+
+function findProduct(id){ for (const c of COMPANIES) { const p = c.products.find(x => x.id === id); if (p) return {p, c}; } return null; }
+function renderItem(id){
+  const t = T[L], r = findProduct(id); if (!r) return; const {p, c} = r;
+  const fact = (k, v) => v ? `<div><small>${t[k]}</small>${esc(v[L])}</div>` : '';
+  $('#item').innerHTML = `<div class="pd"><div class="im"><img src="${p.img}" alt="${esc(nm(p))}">${p.img2 ? `<img class="im2" src="${p.img2}" alt="${esc(nm(p))}">` : ''}</div><div>
+    <span class="co">${esc(c.name[L])} · ${esc(CATS[p.cat][L])}</span>
+    <h1>${esc(nm(p))}</h1>${L === 'ar' ? `<div dir="ltr" style="text-align:end;color:var(--mut);font-size:15px;margin:-4px 0 8px">${esc(p.n)}</div>` : ''}
+    <p class="lead" style="margin:0">${esc(p.sp[L])}</p>
+    <div class="facts">${fact('fComp', p.comp)}${fact('fForm', p.form)}${fact('fSpecies', p.species)}${fact('fUse', p.use)}</div>
+    ${p.adv ? `<h2>${t.hAdv}</h2><ul>${p.adv[L].map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+    ${p.ind ? `<h2>${t.hInd}</h2><p style="margin:0">${esc(p.ind[L])}</p>` : ''}
+    ${p.dose ? `<h2>${t.hDose}</h2><table class="dose"><thead><tr><th>${t.dSp}</th><th>${t.dDose}</th></tr></thead><tbody>${p.dose.map(d => `<tr><td>${esc(d[0][L])}</td><td>${esc(d[1][L])}</td></tr>`).join('')}</tbody></table><p class="note">${t.vetNote}</p>` : (p.comp ? '' : `<p class="soon">${t.soonInfo}</p>`)}
+    ${p.notes ? `<ul style="margin-top:12px">${p.notes[L].map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+    ${p.ci ? `<h2>${t.hCi}</h2><ul>${p.ci[L].map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+    ${p.wd ? `<h2>${t.hWd}</h2><p style="margin:0">${esc(p.wd[L])}</p>` : ''}
+    <div class="callout"><b>${t.pOrder}</b><a class="btn btn-acc" href="#contact">${t.nContact}</a></div>
+  </div></div>`;
+}
+
+function badge(p){ const t = T[L]; return p.status === 'in' ? `<span class="instock">${t.inStock}</span>` : `<span class="pre">${t.pre}</span>`; }
+function priceHtml(p){ const t = T[L]; return p.status === 'in' ? `<span class="price">${money(p.price)}</span>` : (p.old ? `<span class="oldp">${t.oldPrice}: <b>${money(p.old)}</b></span>` : `<span class="oldp">${t.askPrice}</span>`); }
+function preLink(p){ return wa(CONFIG.whatsappOrders, T[L].preMsg(nm(p) + ' - ' + p.n, p.pack[L])); }
+function renderShop(){
+  const t = T[L], q = $('#cq').value.trim().toLowerCase(), s = $('#csort').value;
+  const pv = p => p.price || p.old || 0;
+  let list = CAMEL.filter(p => !q || (p.n + ' ' + (p.na||'') + ' ' + p.sp.ar + ' ' + p.sp.en + ' ' + p.info.ar + ' ' + p.info.en).toLowerCase().includes(q));
+  if (s === 'lo') list = [...list].sort((a, b) => pv(a) - pv(b));
+  if (s === 'hi') list = [...list].sort((a, b) => pv(b) - pv(a));
+  $('#shop').innerHTML = list.length ? list.map(p => `<article class="item">
+    <button class="ph" type="button" data-d="${p.id}" aria-label="${t.det}"><img src="${p.img}" alt="${esc(nm(p))}" loading="lazy"></button>
+    <div class="bd">${badge(p)}<h3>${esc(nm(p))}</h3><span class="sp">${esc(p.sp[L])} · ${esc(p.pack[L])}</span>
+    ${priceHtml(p)}
+    <div class="acts"><button type="button" class="btn-line" data-d="${p.id}">${t.det}</button>${p.status === 'in' ? `<button type="button" class="btn-acc" data-a="${p.id}">${t.add}</button>` : `<a class="btn btn-wa" href="${preLink(p)}" target="_blank" rel="noopener">${t.preOrder}</a>`}</div></div></article>`).join('') : `<p class="empty">${t.none}</p>`;
+}
+
+function openDlg(id){
+  const t = T[L], p = CAMEL.find(x => x.id === id); if (!p) return;
+  dlgItem = p; dlgQty = 1;
+  $('#dlg').innerHTML = `<div class="dl"><div class="ph"><img src="${p.img}" alt="${esc(nm(p))}" loading="lazy"></div><div class="bd">
+    <button class="x" type="button" data-x aria-label="${t.close}">✕</button>
+    ${badge(p)}<h2 style="font-size:28px;margin:0">${esc(nm(p))}</h2>
+    ${priceHtml(p)}<p style="margin:0">${esc(p.info[L])}</p>
+    <dl><dt>${t.dPack}</dt><dd>${esc(p.pack[L])}</dd>${p.origin ? `<dt>${t.dOrigin}</dt><dd>${esc(p.origin[L])}</dd>` : ''}<dt>${t.dUse}</dt><dd>${esc(p.use[L])}</dd></dl>
+    ${p.status === 'in' ? `<div class="qrow"><span>${t.dQty}</span><span class="stepper"><button type="button" data-q="-1">−</button><span id="dq">1</span><button type="button" data-q="1">+</button></span></div>
+    <button type="button" class="btn-acc" data-dadd>${t.add}</button>` : `<p class="oldp" style="margin:0">${t.preNote}</p><a class="btn btn-wa" href="${preLink(p)}" target="_blank" rel="noopener">${t.preOrder}</a>`}</div></div>`;
+  $('#dlg').showModal();
+}
+
+function addToCart(id, q, btn){
+  cart[id] = (cart[id] || 0) + q; save(); renderCart();
+  if (btn) { const o = btn.textContent; btn.textContent = T[L].added; btn.classList.add('added'); setTimeout(() => { btn.textContent = o; btn.classList.remove('added'); }, 1200); }
+}
+
+function cartItems(){ return Object.entries(cart).map(([id, q]) => ({p: CAMEL.find(x => x.id === id), q})).filter(x => x.p && x.p.status === 'in' && x.q > 0); }
+
+function renderCart(){
+  const t = T[L], items = cartItems();
+  $('#bagN').textContent = items.reduce((s, x) => s + x.q, 0);
+  $('#lines').innerHTML = items.length ? items.map(({p, q}) => `<div class="line"><button type="button" class="ph" data-d="${p.id}" aria-label="${t.det}"><img src="${p.img}" alt="${esc(nm(p))}" loading="lazy"></button>
+    <div><h3><button type="button" class="ln" data-d="${p.id}">${esc(nm(p))}</button></h3><span class="sp">${esc(p.pack[L])} · ${money(p.price)}</span></div>
+    <div class="end"><b>${money(p.price * q)}</b><span class="stepper"><button type="button" data-c="${p.id}" data-s="-1">−</button><span>${q}</span><button type="button" data-c="${p.id}" data-s="1">+</button></span><button type="button" class="rm" data-r="${p.id}">${t.remove}</button></div></div>`).join('')
+    : `<p class="empty">${t.ctEmpty}</p><a class="btn btn-deep" href="#camel">${t.ctBrowse}</a>`;
+  $('#tot').textContent = money(items.reduce((s, x) => s + x.p.price * x.q, 0));
+  $('#sumForm').style.display = items.length ? '' : 'none';
+}
+
+function render(){
+  const t = T[L], d = document.documentElement;
+  d.lang = L; d.dir = L === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i]').forEach(el => { const v = t[el.dataset.i]; if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('[data-ph]').forEach(el => el.placeholder = t[el.dataset.ph]);
+  document.title = L === 'ar' ? 'الصفوة الدوائية' : 'Alsafwa Pharmaceutical';
+  $('#lang').textContent = t.toggle;
+  document.querySelectorAll('.wa-link').forEach(a => a.href = wa(CONFIG.whatsappContact, t.waMsg));
+  $('#waShow').textContent = t.waTalk; $('#phShow').textContent = CONFIG.phone; $('#mlShow').textContent = CONFIG.email;
+  $('#svcGrid').innerHTML = SVC.map(s => `<div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${s.i}</svg><h3>${s.t[L]}</h3><p>${s.p[L]}</p></div>`).join('');
+  $('#faqList').innerHTML = FAQ.map(f => `<details><summary>${f.q[L]}</summary><p>${f.a[L]}</p></details>`).join('');
+  $('#tabs').innerHTML = COMPANIES.map(c => `<button type="button" role="tab" aria-selected="${c.id === comp}" data-c="${c.id}">${esc(c.name[L])}</button>`).join('');
+  const kv = $('#cat').value || 'all';
+  $('#cat').innerHTML = Object.entries(CATS).map(([k, v]) => `<option value="${k}">${v[L]}</option>`).join(''); $('#cat').value = kv;
+  const sv = $('#csort').value || 'def';
+  $('#csort').innerHTML = Object.entries(t.sorts).map(([k, v]) => `<option value="${k}">${v}</option>`).join(''); $('#csort').value = sv;
+  const tv = $('#fType').selectedIndex;
+  $('#fType').innerHTML = t.types.map(x => `<option>${x}</option>`).join(''); $('#fType').selectedIndex = Math.max(0, tv);
+  renderProducts(); renderShop(); renderCart();
+  const h = location.hash.slice(1); if (h.startsWith('p-')) renderItem(h.slice(2));
+}
+
+function showMsg(box, text, href){
+  box.style.display = 'block'; box.firstElementChild.textContent = text;
+  const a = box.querySelector('a'); a.style.display = href ? '' : 'none'; if (href) a.href = href;
+}
+
+$('#lang').addEventListener('click', () => { L = L === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('safwa-lang', L); } catch(e) {} render(); });
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; comp = b.dataset.c; render(); });
+$('#q').addEventListener('input', renderProducts);
+$('#cat').addEventListener('change', renderProducts);
+$('#cq').addEventListener('input', renderShop);
+$('#csort').addEventListener('change', renderShop);
+$('#shop').addEventListener('click', e => {
+  const d = e.target.closest('[data-d]'), a = e.target.closest('[data-a]');
+  if (d) openDlg(d.dataset.d); else if (a) addToCart(a.dataset.a, 1, a);
+});
+$('#dlg').addEventListener('click', e => {
+  if (e.target === $('#dlg') || e.target.closest('[data-x]')) { $('#dlg').close(); return; }
+  const q = e.target.closest('[data-q]');
+  if (q) { dlgQty = Math.max(1, dlgQty + Number(q.dataset.q)); $('#dq').textContent = dlgQty; }
+  const b = e.target.closest('[data-dadd]');
+  if (b && dlgItem) { addToCart(dlgItem.id, dlgQty, b); setTimeout(() => $('#dlg').close(), 700); }
+});
+$('#lines').addEventListener('click', e => {
+  const dd = e.target.closest('[data-d]'); if (dd) { openDlg(dd.dataset.d); return; }
+  const s = e.target.closest('[data-s]'), r = e.target.closest('[data-r]');
+  if (s) { const id = s.dataset.c; cart[id] = Math.max(0, (cart[id] || 0) + Number(s.dataset.s)); if (!cart[id]) delete cart[id]; }
+  if (r) delete cart[r.dataset.r];
+  if (s || r) { save(); renderCart(); }
+});
+$('#sumForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = T[L], n = $('#oName').value.trim(), p = $('#oPhone').value.trim(), items = cartItems();
+  if (!n || !p) { showMsg($('#oMsg'), t.ctErr); return; }
+  const lines = items.map(({p: it, q}, i) => `${i + 1}. ${nm(it)} - ${it.n} (${it.pack[L]}) × ${q} = ${money(it.price * q)}`).join('\n');
+  const tot = money(items.reduce((s, x) => s + x.p.price * x.q, 0));
+  showMsg($('#oMsg'), t.ctReady, wa(CONFIG.whatsappOrders, t.orderMsg(lines, tot, n, p, $('#oNotes').value.trim())));
+});
+$('#inquiry').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = T[L], n = $('#fName').value.trim(), p = $('#fPhone').value.trim(), m = $('#fMsg').value.trim();
+  if (!n || !p || !m) { showMsg($('#fMsgBox'), t.iErr); return; }
+  showMsg($('#fMsgBox'), t.iReady, wa(CONFIG.whatsappContact, t.inqMsg(n, p, $('#fType').value, $('#fCity').value.trim(), m)));
+});
+window.addEventListener('hashchange', route);
+$('#yr').textContent = new Date().getFullYear();
+render(); route();
+}
+</script>
+</body>
+</html>
