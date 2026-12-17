@@ -31,7 +31,7 @@ button,.btn{font:inherit;font-weight:700;border:0;border-radius:10px;min-height:
 .btn-acc{background:var(--acc);color:#fff}.btn-wa{background:var(--wa);color:#fff}.btn-deep{background:var(--deep);color:#fff}
 .btn-ghost{background:transparent;color:#fff;border:2px solid #ffffff88}
 .btn-line{background:transparent;color:var(--ink);border:1px solid var(--line)}
-header{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff}
+header{position:sticky;top:0;z-index:10;background:#0f1b33f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff14}
 header .w{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
 .logo svg{width:36px;height:36px}
@@ -49,11 +49,11 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 @media(max-width:900px){nav{order:3;width:100%;flex-wrap:wrap;justify-content:center;gap:4px;padding-bottom:10px;margin:0}nav a{flex:none;padding:6px 10px;font-size:14px}}
 @media(min-width:901px) and (max-width:1360px){header .w{gap:10px}nav a{padding:6px 8px;font-size:14px}html[lang=en] .logo{font-size:17px}}
 .view{display:none}.view.on{display:block}
-.band{background:var(--deep);color:#fff;padding:40px 0}
+.band{background:radial-gradient(900px 300px at 85% 0%,#14a99a33,transparent 70%),linear-gradient(135deg,#0f1b33,#12304a);color:#fff;padding:40px 0;border-bottom:3px solid var(--acc)}
 .band h1{font-size:clamp(32px,4.6vw,48px);margin:0}
-.band p{color:#e6dcc6;margin:.4em 0 0;max-width:62ch}
-.band.sand{background:#7a4f1d}.band.sand p{color:#f3e2c8}
-.hero{background:var(--deep);color:#fff;padding:40px 0 64px}
+.band p{color:#cfdbe8;margin:.4em 0 0;max-width:62ch}
+.band.sand{background:radial-gradient(900px 300px at 85% 0%,#14a99a40,transparent 70%),linear-gradient(135deg,#0d2a3a,#0f1b33)}.band.sand p{color:#cfe9e5}
+.hero{background:radial-gradient(700px 500px at 20% 45%,#14a99a38,transparent 70%),radial-gradient(600px 400px at 95% 0%,#1e4d7a55,transparent 70%),linear-gradient(160deg,#0f1b33 30%,#0c2a40);color:#fff;padding:40px 0 64px}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero h1{font-size:clamp(34px,5.2vw,52px);line-height:1.1}
 .hero p{font-size:18px;color:#d3deea;max-width:52ch}
@@ -73,7 +73,7 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .gate{display:block;text-decoration:none;border-radius:18px;padding:26px;color:#fff;min-height:170px}
 .gate h3{font-size:24px;margin:0 0 6px}.gate p{margin:0;color:#ffffffd9}
-.gate.g1{background:var(--deep)}.gate.g2{background:#7a4f1d}.gate.g3{background:#8c6a2c}
+.gate.g1{background:var(--deep)}.gate.g2{background:linear-gradient(135deg,#0d3a48,#0f1b33)}.gate.g3{background:linear-gradient(135deg,#12304a,#0f1b33)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .tabs button{background:var(--deep2);color:var(--ink)}
 .tabs button[aria-selected=true]{background:var(--deep);color:#fff}
@@ -115,9 +115,9 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .logo img{height:52px;width:52px}
 .hero{border-bottom:3px solid var(--gold)}
 .hero h1{color:var(--gold)}
-.hero .mark{width:100%;max-width:400px;height:auto;justify-self:center;background:#fff;border-radius:28px;padding:28px;box-shadow:0 18px 40px #0006}
-.subco{display:flex;align-items:center;gap:12px;margin:6px 0 18px;background:#ffffff14;border:1px solid #ffffff2e;border-radius:14px;padding:8px 14px;width:fit-content;max-width:100%}.subco img{width:46px;height:46px;flex:none}.hero .subco span{font-size:15px;color:#e8eef6;line-height:1.4}.subco b{color:var(--gold)}
-.logo img{background:#fff;border-radius:12px;padding:4px;object-fit:contain}
+.hero .mark{width:100%;max-width:420px;height:auto;justify-self:center;filter:drop-shadow(0 0 40px #14a99a55)}
+.subco{display:flex;align-items:center;gap:16px;margin:8px 0 20px;background:linear-gradient(90deg,#ffffff12,#ffffff06);border:1px solid #d9b46566;border-radius:18px;padding:10px 18px 10px 10px;width:fit-content;max-width:100%}html[dir=rtl] .subco{padding:10px 10px 10px 18px}.subco img{width:84px;height:84px;flex:none;border-radius:50%;box-shadow:0 0 0 2px #d9b46588,0 6px 18px #0007}.subco .t{display:flex;flex-direction:column;line-height:1.35}.hero .subco b{font-size:20px;color:#e9c97a}.hero .subco small{font-size:14px;color:#cfdbe8}
+.logo img{object-fit:contain}
 @media(max-width:760px){.hero .mark{max-width:240px;order:-1}}
 .p .cat,.pd .co,.rm{color:light-dark(#0b7f73,#3fcfbd)}
 .callout{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--deep2);border-radius:16px;padding:18px 22px;margin-top:28px}
@@ -126,7 +126,7 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .note{font-size:13px;color:var(--mut);margin-top:16px}
 .shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:20px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.item .ph{background:linear-gradient(#fbf6ec,#efe4cf);aspect-ratio:4/3;display:grid;place-items:center;cursor:pointer;border:0;padding:0;border-radius:0;width:100%}
+.item .ph{background:linear-gradient(#f6f9fb,#e6eef3);aspect-ratio:4/3;display:grid;place-items:center;cursor:pointer;border:0;padding:0;border-radius:0;width:100%}
 .item .ph{height:230px;aspect-ratio:auto!important;display:flex!important;align-items:center;justify-content:center}
 .item .ph img{max-width:82%;max-height:206px;width:auto;height:auto;object-fit:contain}
 .item .acts{flex-direction:column}
@@ -139,9 +139,9 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .item h3{font-size:17px;margin:0}
 .item .sp{font-size:14px;color:var(--mut)}
 .price{font-size:22px;font-weight:800}
-.pre{font-size:12.5px;font-weight:700;color:#8a4f0e;background:var(--sand);border-radius:6px;padding:2px 8px;align-self:flex-start}
-:root[data-theme=dark] .pre{color:#f0c27a}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pre{color:#f0c27a}}
+.pre{font-size:12.5px;font-weight:700;color:#0b6f66;background:var(--sand);border-radius:6px;padding:2px 8px;align-self:flex-start}
+:root[data-theme=dark] .pre{color:#5fe0cf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pre{color:#5fe0cf}}
 .item .acts{display:flex;gap:8px;margin-top:auto;padding-top:10px}
 .item .acts button{flex:1 1 auto;font-size:15px;padding:8px 10px;white-space:nowrap}.item .acts{flex-wrap:wrap}
 .added{background:var(--wa)!important;color:#fff!important}
@@ -184,10 +184,10 @@ textarea{min-height:110px;resize:vertical}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-top:10px}
 summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 details p{color:var(--mut);margin-top:0}
-footer{background:var(--deep);color:#d8ceb8;padding:32px 0;font-size:15px}
+footer{background:#0b1426;color:#c3cfdd;border-top:3px solid var(--acc);padding:32px 0;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}
-footer .fl{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}footer .fb{display:flex;align-items:center;gap:10px}footer .fb img{height:40px;width:auto}footer .w{align-items:center}
 footer .w{padding-inline-end:90px}
 @media(max-width:600px){footer .w{flex-direction:column;padding-inline-end:20px;padding-bottom:70px}}
 </style>
@@ -197,7 +197,7 @@ footer .w{padding-inline-end:90px}
 <header>
  <div class="w">
   <a class="logo" href="#home">
-   <img src="img/vpharma-mark.webp" alt="">
+   <img src="img/vpharma-mark-w.webp" alt="">
    <span data-i="brand">في فارما</span>
   </a>
   <nav aria-label="Main">
@@ -217,14 +217,14 @@ footer .w{padding-inline-end:90px}
   <div class="w">
    <div>
     <h1 data-i="hTitle">في فارما</h1>
-    <div class="subco"><img src="img/logo-sm.webp" alt=""><span data-i="hSubCo"></span></div>
+    <div class="subco"><img src="img/logo.webp" alt="الصفوة الدوائية"><span class="t"><b data-i="scName">الصفوة الدوائية</b><small data-i="hSubCo"></small></span></div>
     <p data-i="hSub">نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن بالطلب المسبق.</p>
     <div class="cta">
      <a class="btn btn-acc" href="#products" data-i="hCta1">منتجاتنا</a>
      <a class="btn btn-ghost" href="#camel" data-i="hCta2">أدوية سباق الهجن</a>
     </div>
    </div>
-   <img class="mark" src="img/vpharma-logo.webp" alt="V Pharma">
+   <img class="mark" src="img/vpharma-logo-w.webp" alt="V Pharma">
   </div>
  </section>
  <section>
@@ -354,7 +354,7 @@ footer .w{padding-inline-end:90px}
 
 <footer>
  <div class="w">
-  <span>© <span id="yr"></span> <span data-i="brand">الصفوة الدوائية</span>. <span data-i="fTag"></span></span>
+  <span class="fb"><img src="img/vpharma-mark-w.webp" alt=""><img src="img/logo-sm.webp" alt=""><span>© <span id="yr"></span> <span data-i="brand">في فارما</span> · <span data-i="scName">الصفوة الدوائية</span>. <span data-i="fTag"></span></span></span>
   <span class="fl"><a href="#products" data-i="nProd">منتجاتنا</a><a href="#camel" data-i="nCamel">أدوية سباق الهجن</a><a href="#contact" data-i="nContact">تواصل معنا</a></span>
  </div>
 </footer>
@@ -560,7 +560,7 @@ const FAQ = [
 
 const T = {
  ar:{brand:"في فارما",nHome:"الرئيسية",nProd:"منتجاتنا",nCamel:"أدوية سباق الهجن",nPre:"بالطلب المسبق",nCart:"حقيبة المشتريات",nContact:"تواصل معنا",
-  hTitle:"في فارما",hSubCo:"الصفوة الدوائية – إحدى شركات في فارما",hSub:"نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن. متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونشحن إلى جميع دول الخليج.",hCta1:"منتجاتنا",hCta2:"أدوية سباق الهجن",
+  hTitle:"في فارما",scName:"الصفوة الدوائية",hSubCo:"إحدى شركات في فارما – سلطنة عُمان",hSub:"نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن. متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونشحن إلى جميع دول الخليج.",hCta1:"منتجاتنا",hCta2:"أدوية سباق الهجن",
   aTitle:"من نحن",aP1:"في فارما شركة متخصصة في توزيع الأدوية البيطرية والمستلزمات الصحية للحيوانات والدواجن. نعمل وكلاءً وموزعين لشركتي بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام)، ونحرص على وصول المنتج الأصلي بحالته المثالية لكل عملائنا. وتتبع لها شركة الصفوة الدوائية في سلطنة عُمان.",aP2:"نخدم الأطباء البيطريين، والصيدليات البيطرية، ومزارع الماشية والدواجن، وملاك الهجن، ونقدّم الدعم الفني والمشورة في اختيار المنتج المناسب.",
   v1t:"منتجات أصلية ومعتمدة",v1p:"كل منتجاتنا مسجّلة ومن شركات معتمدة، مع ضمان التخزين السليم.",v2t:"متواجدون في عُمان والإمارات",v2p:"متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونوفر الشحن إلى جميع دول مجلس التعاون الخليجي في أسرع وقت.",v3t:"دعم فني بيطري",v3p:"فريق من الأطباء البيطريين للرد على استفساراتك وترشيح البدائل المناسبة.",
   sTitle:"خدماتنا",g1:"منتجات بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام).",g2:"اطلب مسبقًا وأضف الأصناف إلى حقيبتك.",g3:"بيانات التواصل ونموذج الاستفسارات.",fTitle:"أسئلة شائعة",
@@ -577,7 +577,7 @@ const T = {
   inqMsg:(n,p,t,c,m)=>`استفسار جديد من الموقع\nالاسم: ${n}\nالجوال: ${p}\nنوع العميل: ${t}\nالمدينة: ${c||"-"}\n\n${m}`,
   waMsg:"السلام عليكم، أريد الاستفسار عن منتجاتكم.",waTalk:"تحدث إلينا",fTag:"جميع الحقوق محفوظة",toggle:"English"},
  en:{brand:"V Pharma",nHome:"Home",nProd:"Our products",nCamel:"Camel racing medicines",nPre:"Pre-order",nCart:"Shopping bag",nContact:"Contact us",
-  hTitle:"V Pharma",hSubCo:"Alsafwa Pharmaceutical – a V Pharma company",hSub:"We supply vets, farms and veterinary pharmacies with approved medicines and supplies from leading manufacturers, plus camel racing medicines and supplements. We operate in the Sultanate of Oman and the United Arab Emirates, and ship to all GCC countries.",hCta1:"Our products",hCta2:"Camel racing medicines",
+  hTitle:"V Pharma",scName:"Alsafwa Pharmaceutical",hSubCo:"A V Pharma company – Sultanate of Oman",hSub:"We supply vets, farms and veterinary pharmacies with approved medicines and supplies from leading manufacturers, plus camel racing medicines and supplements. We operate in the Sultanate of Oman and the United Arab Emirates, and ship to all GCC countries.",hCta1:"Our products",hCta2:"Camel racing medicines",
   aTitle:"About us",aP1:"V Pharma specialises in distributing veterinary medicines and animal and poultry health supplies. We represent Beleka (Belarus) and Visagrico (Vietnam) and make sure every customer receives genuine products in perfect condition. Alsafwa Pharmaceutical in Oman is a V Pharma company.",aP2:"We serve veterinarians, veterinary pharmacies, livestock and poultry farms and camel owners, and offer technical support in choosing the right product.",
   v1t:"Genuine, approved products",v1p:"Every product is registered and comes from approved manufacturers, with proper storage.",v2t:"Based in Oman and the UAE",v2p:"We operate in the Sultanate of Oman and the United Arab Emirates, and ship quickly to all Gulf Cooperation Council countries.",v3t:"Veterinary support",v3p:"Our vets answer your questions and suggest suitable alternatives.",
   sTitle:"Our services",g1:"Products from Beleka (Belarus) and Visagrico (Vietnam).",g2:"Pre-order and add items to your bag.",g3:"Contact details and the inquiry form.",fTitle:"Frequently asked questions",
