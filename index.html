@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>في فارما | V Pharma</title>
-<meta name="claude:search" content="Bilingual Arabic and English website for a veterinary medicines company, split into pages: home, our products catalogue grouped by supplier company, a pre-order shop for camel racing medicines with prices, details and a shopping bag, and a contact page. The bag sends the order as a WhatsApp message. Navy and teal brand of V Pharma, with its subsidiary Alsafwa Pharmaceutical.">
-<meta name="description" content="في فارما والصفوة الدوائية - أدوية بيطرية وأدوية سباق الهجن | V Pharma and Alsafwa Pharmaceutical - veterinary and camel racing medicines">
+<title>الصفوة الدوائية | Alsafwa Pharmaceutical</title>
+<meta name="claude:search" content="Bilingual Arabic and English website for a veterinary medicines company, split into pages: home, our products catalogue grouped by supplier company, a pre-order shop for camel racing medicines with prices, details and a shopping bag, and a contact page. The bag sends the order as a email message. Alsafwa Pharmaceutical brand (a V Pharma company) in black and gold, a branch of V Pharma.">
+<meta name="description" content="الصفوة الدوائية وفي فارما - أدوية بيطرية وأدوية سباق الهجن | V Pharma and Alsafwa Pharmaceutical - veterinary and camel racing medicines">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0b111b);--ink:light-dark(#0f1b33,#e8eef6);--mut:light-dark(#4b5a6e,#a7b4c4);
---deep:#0f1b33;--deep2:light-dark(#eef4f7,#152033);--acc:#14a99a;--gold:#3fcfbd;--card:light-dark(#ffffff,#111a29);--line:light-dark(#d5e1e8,#26344a);--wa:#1fa855;--sand:light-dark(#e7f4f2,#132430)}
+--bg:light-dark(#ffffff,#0f0d0a);--ink:light-dark(#1a1712,#f0ebe1);--mut:light-dark(#5f5748,#bdb4a3);
+--deep:#1a1712;--deep2:light-dark(#f7f2e8,#211d16);--acc:#c39a4a;--gold:#d9b465;--card:light-dark(#ffffff,#1a1712);--line:light-dark(#e7dcc8,#3b3326);--wa:#1fa855;--sand:light-dark(#f5eee0,#231e15)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -25,21 +25,18 @@ section{padding:64px 0}
 .lead{color:var(--mut);max-width:62ch;font-size:17px}
 button,.btn{font:inherit;font-weight:700;border:0;border-radius:10px;min-height:44px;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.btn-wa::before{content:'';width:22px;height:22px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z'/%3E%3C/svg%3E") center/contain no-repeat}
-.ci a.wa-link svg{color:#1fa855}
-.fab{position:fixed;inset-inline-end:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 20px #0004;z-index:20}.fab svg{width:32px;height:32px}
-.btn-acc{background:var(--acc);color:#fff}.btn-wa{background:var(--wa);color:#fff}.btn-deep{background:var(--deep);color:#fff}
+.btn-acc{background:linear-gradient(180deg,#e2c178,#c39a4a);color:#1b1a17}.btn-acc:hover{filter:brightness(1.06)}.btn-send{width:100%}button:disabled{opacity:.6;cursor:wait}.btn-deep{background:var(--deep);color:#fff}
 .btn-ghost{background:transparent;color:#fff;border:2px solid #ffffff88}
 .btn-line{background:transparent;color:var(--ink);border:1px solid var(--line)}
-header{position:sticky;top:0;z-index:10;background:#0f1b33f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff14}
+header{position:sticky;top:0;z-index:10;background:#1a1712f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff14}
 header .w{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
 .logo svg{width:36px;height:36px}
 nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto;align-items:center}
 nav a{text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:600;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center;min-height:44px}
-nav a small{font-size:12px;font-weight:400;color:#9fd8d0}
+nav a small{font-size:12px;font-weight:400;color:#d9c79a}
 nav a:hover{background:#ffffff1a}
-nav a.on{background:var(--gold);color:#0f1b33}nav a.on small{color:#4b6168}
+nav a.on{background:var(--gold);color:#1a1712}nav a.on small{color:#5a4a2a}
 .bag{flex-direction:row!important;align-items:center;gap:6px}
 .cart-ic{width:22px;height:22px;flex:none}
 .camel-ic{width:32px;height:27px;flex:none}
@@ -49,14 +46,14 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 @media(max-width:900px){nav{order:3;width:100%;flex-wrap:wrap;justify-content:center;gap:4px;padding-bottom:10px;margin:0}nav a{flex:none;padding:6px 10px;font-size:14px}}
 @media(min-width:901px) and (max-width:1360px){header .w{gap:10px}nav a{padding:6px 8px;font-size:14px}html[lang=en] .logo{font-size:17px}}
 .view{display:none}.view.on{display:block}
-.band{background:radial-gradient(900px 300px at 85% 0%,#14a99a33,transparent 70%),linear-gradient(135deg,#0f1b33,#12304a);color:#fff;padding:40px 0;border-bottom:3px solid var(--acc)}
+.band{background:radial-gradient(900px 300px at 85% 0%,#c39a4a33,transparent 70%),linear-gradient(135deg,#1a1712,#2b2418);color:#fff;padding:40px 0;border-bottom:3px solid var(--acc)}
 .band h1{font-size:clamp(32px,4.6vw,48px);margin:0}
-.band p{color:#cfdbe8;margin:.4em 0 0;max-width:62ch}
-.band.sand{background:radial-gradient(900px 300px at 85% 0%,#14a99a40,transparent 70%),linear-gradient(135deg,#0d2a3a,#0f1b33)}.band.sand p{color:#cfe9e5}
-.hero{background:radial-gradient(700px 500px at 20% 45%,#14a99a38,transparent 70%),radial-gradient(600px 400px at 95% 0%,#1e4d7a55,transparent 70%),linear-gradient(160deg,#0f1b33 30%,#0c2a40);color:#fff;padding:40px 0 64px}
+.band p{color:#e3dccd;margin:.4em 0 0;max-width:62ch}
+.band.sand{background:radial-gradient(900px 300px at 85% 0%,#c39a4a40,transparent 70%),linear-gradient(135deg,#251f15,#1a1712)}.band.sand p{color:#eadfc6}
+.hero{background:radial-gradient(700px 500px at 20% 45%,#c39a4a38,transparent 70%),radial-gradient(600px 400px at 95% 0%,#6b522655,transparent 70%),linear-gradient(160deg,#1a1712 30%,#231d13);color:#fff;padding:40px 0 64px}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero h1{font-size:clamp(34px,5.2vw,52px);line-height:1.1}
-.hero p{font-size:18px;color:#d3deea;max-width:52ch}
+.hero p{font-size:18px;color:#e6dfd0;max-width:52ch}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .hero svg{width:100%;height:auto;max-height:440px}
 @media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:260px;order:-1}}
@@ -73,7 +70,7 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .gate{display:block;text-decoration:none;border-radius:18px;padding:26px;color:#fff;min-height:170px}
 .gate h3{font-size:24px;margin:0 0 6px}.gate p{margin:0;color:#ffffffd9}
-.gate.g1{background:var(--deep)}.gate.g2{background:linear-gradient(135deg,#0d3a48,#0f1b33)}.gate.g3{background:linear-gradient(135deg,#12304a,#0f1b33)}
+.gate.g1{background:var(--deep)}.gate.g2{background:linear-gradient(135deg,#3a2e1a,#1a1712)}.gate.g3{background:linear-gradient(135deg,#2b2418,#1a1712)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .tabs button{background:var(--deep2);color:var(--ink)}
 .tabs button[aria-selected=true]{background:var(--deep);color:#fff}
@@ -115,11 +112,16 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .logo img{height:52px;width:52px}
 .hero{border-bottom:3px solid var(--gold)}
 .hero h1{color:var(--gold)}
-.hero .mark{width:100%;max-width:420px;height:auto;justify-self:center;filter:drop-shadow(0 0 40px #14a99a55)}
-.subco{display:flex;align-items:center;gap:16px;margin:8px 0 20px;background:linear-gradient(90deg,#ffffff12,#ffffff06);border:1px solid #d9b46566;border-radius:18px;padding:10px 18px 10px 10px;width:fit-content;max-width:100%}html[dir=rtl] .subco{padding:10px 10px 10px 18px}.subco img{width:84px;height:84px;flex:none;border-radius:50%;box-shadow:0 0 0 2px #d9b46588,0 6px 18px #0007}.subco .t{display:flex;flex-direction:column;line-height:1.35}.hero .subco b{font-size:20px;color:#e9c97a}.hero .subco small{font-size:14px;color:#cfdbe8}
+.hero .mark{width:100%;max-width:420px;height:auto;justify-self:center;filter:drop-shadow(0 0 40px #c39a4a55)}
+.subco{display:flex;align-items:center;gap:16px;margin:8px 0 20px;background:linear-gradient(90deg,#ffffff12,#ffffff06);border:1px solid #d9b46566;border-radius:18px;padding:10px 18px 10px 10px;width:fit-content;max-width:100%}html[dir=rtl] .subco{padding:10px 10px 10px 18px}.subco img{width:84px;height:84px;flex:none;border-radius:50%;box-shadow:0 0 0 2px #d9b46588,0 6px 18px #0007}.subco .t{display:flex;flex-direction:column;line-height:1.35}.hero .subco b{font-size:20px;color:#e9c97a}.hero .subco small{font-size:14px;color:#e3dccd}
 .logo img{object-fit:contain}
 @media(max-width:760px){.hero .mark{max-width:240px;order:-1}}
-.p .cat,.pd .co,.rm{color:light-dark(#0b7f73,#3fcfbd)}
+.hero .mark.sf{max-width:400px;border-radius:50%;filter:drop-shadow(0 0 46px #d9b46555) drop-shadow(0 10px 30px #0008)}
+.subco.vp{border-color:#7fe0d444;padding:8px 16px 8px 12px}html[dir=rtl] .subco.vp{padding:8px 12px 8px 16px}.subco.vp img{width:46px;height:auto;border-radius:0;box-shadow:none}.hero .subco.vp b{font-size:16px;color:#7fe0d4}.hero .subco.vp small{font-size:13px}
+.logo img{border-radius:50%}footer .fb img.fsf{height:52px;border-radius:50%}footer .fb img.fvp{height:28px;opacity:.85}
+@media(max-width:760px){.hero .mark.sf{max-width:230px}}
+
+.p .cat,.pd .co,.rm{color:light-dark(#8a6420,#d9b465)}
 .callout{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--deep2);border-radius:16px;padding:18px 22px;margin-top:28px}
 .callout b{font-size:18px}
 .empty{color:var(--mut);padding:24px 0}
@@ -139,7 +141,7 @@ nav .col{display:flex;flex-direction:column;line-height:1.3}
 .item h3{font-size:17px;margin:0}
 .item .sp{font-size:14px;color:var(--mut)}
 .price{font-size:22px;font-weight:800}
-.pre{font-size:12.5px;font-weight:700;color:#0b6f66;background:var(--sand);border-radius:6px;padding:2px 8px;align-self:flex-start}
+.pre{font-size:12.5px;font-weight:700;color:#8a6420;background:var(--sand);border-radius:6px;padding:2px 8px;align-self:flex-start}
 :root[data-theme=dark] .pre{color:#5fe0cf}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pre{color:#5fe0cf}}
 .item .acts{display:flex;gap:8px;margin-top:auto;padding-top:10px}
@@ -184,7 +186,7 @@ textarea{min-height:110px;resize:vertical}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-top:10px}
 summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 details p{color:var(--mut);margin-top:0}
-footer{background:#0b1426;color:#c3cfdd;border-top:3px solid var(--acc);padding:32px 0;font-size:15px}
+footer{background:#14110d;color:#d8cfbf;border-top:3px solid var(--acc);padding:32px 0;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer .fl{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}footer .fb{display:flex;align-items:center;gap:10px}footer .fb img{height:40px;width:auto}footer .w{align-items:center}
@@ -197,8 +199,8 @@ footer .w{padding-inline-end:90px}
 <header>
  <div class="w">
   <a class="logo" href="#home">
-   <img src="img/vpharma-mark-w.webp" alt="">
-   <span data-i="brand">في فارما</span>
+   <img src="img/logo-sm.webp" alt="">
+   <span data-i="brand">الصفوة الدوائية</span>
   </a>
   <nav aria-label="Main">
    <a href="#home" data-v="home" class="bag"><svg class="cart-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg><span data-i="nHome">الرئيسية</span></a>
@@ -216,15 +218,15 @@ footer .w{padding-inline-end:90px}
  <section class="hero">
   <div class="w">
    <div>
-    <h1 data-i="hTitle">في فارما</h1>
-    <div class="subco"><img src="img/logo.webp" alt="الصفوة الدوائية"><span class="t"><b data-i="scName">الصفوة الدوائية</b><small data-i="hSubCo"></small></span></div>
+    <h1 data-i="hTitle">الصفوة الدوائية</h1>
+    <div class="subco vp"><img src="img/vpharma-mark-w.webp" alt="V Pharma"><span class="t"><b data-i="vpName">في فارما</b><small data-i="hSubCo"></small></span></div>
     <p data-i="hSub">نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن بالطلب المسبق.</p>
     <div class="cta">
      <a class="btn btn-acc" href="#products" data-i="hCta1">منتجاتنا</a>
      <a class="btn btn-ghost" href="#camel" data-i="hCta2">أدوية سباق الهجن</a>
     </div>
    </div>
-   <img class="mark" src="img/vpharma-logo-w.webp" alt="V Pharma">
+   <img class="mark sf" src="img/logo.webp" alt="الصفوة الدوائية">
   </div>
  </section>
  <section>
@@ -307,9 +309,10 @@ footer .w{padding-inline-end:90px}
     <div class="tot"><span data-i="ctTotal">الإجمالي</span><span id="tot"></span></div>
     <label><span data-i="iName">الاسم</span><input id="oName" required autocomplete="name"></label>
     <label><span data-i="iPhone">رقم الجوال</span><input id="oPhone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    <label><span data-i="iEmail">البريد الإلكتروني (اختياري)</span><input id="oEmail" type="email" autocomplete="email" dir="ltr"></label>
     <label><span data-i="ctNotes">ملاحظات</span><textarea id="oNotes" style="min-height:70px"></textarea></label>
-    <button class="btn-wa" type="submit" data-i="ctSend">إرسال الطلب على واتساب</button>
-    <div class="msg" id="oMsg" role="status"><span></span> <a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-i="iOpen">فتح واتساب</a></div>
+    <button class="btn-acc btn-send" type="submit" data-i="ctSend">إرسال الطلب</button>
+    <div class="msg" id="oMsg" role="status"><span></span> <a class="btn btn-line" href="#" data-i="iOpen">الإرسال عبر تطبيق البريد</a></div>
    </form>
   </div>
  </section>
@@ -320,12 +323,8 @@ footer .w{padding-inline-end:90px}
  <section>
   <div class="w two">
    <div class="ci">
-    <a class="wa-link" href="#" target="_blank" rel="noopener">
-     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-     <span><small data-i="ciWa">واتساب</small><b id="waShow"></b></span>
-    </a>
-    <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></svg>
-     <span><small data-i="ciAddr">العنوان</small><b data-i="addr"></b></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+     <span><small data-i="ciWa">الشحن</small><b id="waShow"></b></span></div>
     <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 10.4 3.5 2.1-.8 1.3L11 13V7h2Z"/></svg>
      <span><small data-i="ciHours">مواعيد العمل</small><b data-i="hours"></b></span></div>
    </div>
@@ -339,22 +338,22 @@ footer .w{padding-inline-end:90px}
      <label><span data-i="iType">نوع العميل</span><select id="fType"></select></label>
      <label><span data-i="iCity">الدولة / المدينة</span><input id="fCity"></label>
     </div>
+    <label><span data-i="iEmail">البريد الإلكتروني (اختياري)</span><input id="fEmail" type="email" autocomplete="email" dir="ltr"></label>
     <label><span data-i="iMsg">استفسارك أو طلبك</span><textarea id="fMsg" required></textarea></label>
-    <button class="btn-wa" type="submit" data-i="iSend">إرسال الاستفسار</button>
-    <div class="msg" id="fMsgBox" role="status"><span></span> <a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-i="iOpen">فتح واتساب</a></div>
+    <button class="btn-acc btn-send" type="submit" data-i="iSend">إرسال الاستفسار</button>
+    <div class="msg" id="fMsgBox" role="status"><span></span> <a class="btn btn-line" href="#" data-i="iOpen">الإرسال عبر تطبيق البريد</a></div>
    </form>
   </div>
  </section>
 </div>
 </main>
 
-<a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
 
 <dialog id="dlg"></dialog>
 
 <footer>
  <div class="w">
-  <span class="fb"><img src="img/vpharma-mark-w.webp" alt=""><img src="img/logo-sm.webp" alt=""><span>© <span id="yr"></span> <span data-i="brand">في فارما</span> · <span data-i="scName">الصفوة الدوائية</span>. <span data-i="fTag"></span></span></span>
+  <span class="fb"><img class="fsf" src="img/logo-sm.webp" alt=""><img class="fvp" src="img/vpharma-mark-w.webp" alt=""><span>© <span id="yr"></span> <span data-i="brand">الصفوة الدوائية</span> · <span data-i="vpName">في فارما</span>. <span data-i="fTag"></span></span></span>
   <span class="fl"><a href="#products" data-i="nProd">منتجاتنا</a><a href="#camel" data-i="nCamel">أدوية سباق الهجن</a><a href="#contact" data-i="nContact">تواصل معنا</a></span>
  </div>
 </footer>
@@ -363,9 +362,7 @@ footer .w{padding-inline-end:90px}
 {
 /* ================= EDIT HERE: settings ================= */
 const CONFIG = {
-  whatsappOrders: "971522757206",   // رقم واتساب استقبال طلبات الحقيبة (بالصيغة الدولية بدون +)
-  whatsappContact: "971522757206",  // رقم واتساب صفحة التواصل والاستفسارات
-  phone: "+968 9494 9706",
+  email: "ahmed.elmogy@alsafwa-vet.com",  // البريد الذي تصله الطلبات والاستفسارات (عبر FormSubmit)
   currency: {ar:"دولار", en:"USD"}
 };
 
@@ -545,59 +542,59 @@ const CAMEL = [
 
 const CATS = {all:{ar:"كل الأصناف",en:"All categories"},abx:{ar:"مضادات حيوية",en:"Antibiotics"},vit:{ar:"فيتامينات ومعادن",en:"Vitamins & minerals"},para:{ar:"مضادات طفيليات",en:"Antiparasitics"},dis:{ar:"مطهرات",en:"Disinfectants"},feed:{ar:"إضافات أعلاف",en:"Feed additives"},hor:{ar:"هرمونات وتناسليات",en:"Hormones & reproduction"},top:{ar:"مستحضرات موضعية",en:"Topical"},other:{ar:"أخرى",en:"Other"}};
 const SVC = [
- {i:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>', t:{ar:"توزيع وتوصيل",en:"Distribution & delivery"}, p:{ar:"توصيل الطلبات للعيادات والصيدليات والمزارع في عُمان والإمارات، والشحن لجميع دول الخليج مع الحفاظ على سلسلة التبريد.",en:"Delivery to clinics, pharmacies and farms in Oman and the UAE, and shipping to all GCC countries with the cold chain intact."}},
+ {i:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>', t:{ar:"توزيع وتوصيل",en:"Distribution & delivery"}, p:{ar:"توصيل الطلبات للعيادات والصيدليات والمزارع، والشحن لجميع دول الخليج مع الحفاظ على سلسلة التبريد.",en:"Delivery to clinics, pharmacies and farms, and shipping to all GCC countries with the cold chain intact."}},
  {i:'<path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/>', t:{ar:"أدوية بيطرية معتمدة",en:"Approved veterinary medicines"}, p:{ar:"مضادات حيوية، مضادات طفيليات، هرمونات تناسلية، فيتامينات ومقويات، ومستحضرات موضعية.",en:"Antibiotics, antiparasitics, reproductive hormones, vitamins and tonics, and topical products."}},
  {i:'<path d="M4 20c2-6 5-9 8-9s4 2 6 2 2-3 2-3M8 20v-5M16 20v-6"/><circle cx="19" cy="6" r="2"/>', t:{ar:"أدوية سباق الهجن",en:"Camel racing medicines"}, p:{ar:"مكملات وأدوية الهجن بالطلب المسبق.",en:"Camel supplements and medicines on pre-order."}},
  {i:'<path d="M4 20c0-4 4-6 8-6s8 2 8 6"/><circle cx="12" cy="8" r="4"/>', t:{ar:"استشارات بيطرية",en:"Veterinary advice"}, p:{ar:"أطباء بيطريون يساعدونك في اختيار العلاج المناسب.",en:"Vets who help you choose the right treatment."}}
 ];
 const FAQ = [
- {q:{ar:"كيف أطلب من منتجاتكم؟",en:"How do I order your products?"}, a:{ar:"للطلب من «منتجاتنا» تواصل معنا من صفحة التواصل. أما أدوية سباق الهجن فأضفها للحقيبة إذا كانت متاحة، أو أرسل طلبك على واتساب إذا كانت الكمية منتهية. وإذا كان لديك طلب خاص يمكنك إرساله لنا، وسنوفره لك في أسرع وقت.",en:"For our products, reach us from the contact page. For camel racing medicines, add them to the bag if they are available, or send your order on WhatsApp if the item is out of stock. If you have a special request, send it to us and we will get it for you as soon as possible."}},
+ {q:{ar:"كيف أطلب من منتجاتكم؟",en:"How do I order your products?"}, a:{ar:"للطلب من «منتجاتنا» تواصل معنا من صفحة التواصل. أما أدوية سباق الهجن فأضفها للحقيبة إذا كانت متاحة، أو أرسل طلبًا مسبقًا من نموذج التواصل إذا كانت الكمية منتهية. وإذا كان لديك طلب خاص يمكنك إرساله لنا، وسنوفره لك في أسرع وقت.",en:"For our products, reach us from the contact page. For camel racing medicines, add them to the bag if they are available, or send a pre-order request from the contact form if the item is out of stock. If you have a special request, send it to us and we will get it for you as soon as possible."}},
  {q:{ar:"ما المقصود بالطلب المسبق؟",en:"What does pre-order mean?"}, a:{ar:"تطلب منا الصنف غير المتوفر داخل الدولة، ونبلغك بسعره شاملًا الشحن ومدة التوصيل، ويتم تأكيد الطلب بدفع 50٪ من ثمن المنتج.",en:"You order an item that is not available in the country. We tell you its price including shipping and the delivery time, and the order is confirmed with a 50% payment of the product price."}},
- {q:{ar:"أين تتواجدون، وهل تشحنون لدولتي؟",en:"Where are you based, and do you ship to my country?"}, a:{ar:"نتواجد في سلطنة عُمان والإمارات العربية المتحدة، ويمكننا الشحن إلى جميع دول الخليج: السعودية، الكويت، قطر، البحرين، عُمان والإمارات.",en:"We are in the Sultanate of Oman and the United Arab Emirates, and we can ship to all Gulf countries: Saudi Arabia, Kuwait, Qatar, Bahrain, Oman and the UAE."}},
+ {q:{ar:"هل تشحنون لدولتي؟",en:"Do you ship to my country?"}, a:{ar:"نعم، يمكننا الشحن إلى جميع دول الخليج: السعودية، الكويت، قطر، البحرين، عُمان والإمارات.",en:"Yes, we can ship to all Gulf countries: Saudi Arabia, Kuwait, Qatar, Bahrain, Oman and the UAE."}},
  {q:{ar:"هل توجد أسعار خاصة للجملة؟",en:"Do you offer wholesale prices?"}, a:{ar:"نعم، تتوفر أسعار خاصة للصيدليات البيطرية والمزارع والطلبات الكبيرة.",en:"Yes, pharmacies, farms and large orders get special prices."}},
  {q:{ar:"هل المنتجات أصلية؟",en:"Are the products genuine?"}, a:{ar:"نعم، جميع منتجاتنا أصلية ومسجّلة، وتصلنا من الشركات المصنّعة مباشرة، ونحافظ على ظروف التخزين المناسبة.",en:"All products come directly from the manufacturers, are registered, and are stored properly."}}
 ];
 
 const T = {
- ar:{brand:"في فارما",nHome:"الرئيسية",nProd:"منتجاتنا",nCamel:"أدوية سباق الهجن",nPre:"بالطلب المسبق",nCart:"حقيبة المشتريات",nContact:"تواصل معنا",
-  hTitle:"في فارما",scName:"الصفوة الدوائية",hSubCo:"إحدى شركات في فارما – سلطنة عُمان",hSub:"نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن. متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونشحن إلى جميع دول الخليج.",hCta1:"منتجاتنا",hCta2:"أدوية سباق الهجن",
-  aTitle:"من نحن",aP1:"في فارما شركة متخصصة في توزيع الأدوية البيطرية والمستلزمات الصحية للحيوانات والدواجن. نعمل وكلاءً وموزعين لشركتي بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام)، ونحرص على وصول المنتج الأصلي بحالته المثالية لكل عملائنا. وتتبع لها شركة الصفوة الدوائية في سلطنة عُمان.",aP2:"نخدم الأطباء البيطريين، والصيدليات البيطرية، ومزارع الماشية والدواجن، وملاك الهجن، ونقدّم الدعم الفني والمشورة في اختيار المنتج المناسب.",
-  v1t:"منتجات أصلية ومعتمدة",v1p:"كل منتجاتنا مسجّلة ومن شركات معتمدة، مع ضمان التخزين السليم.",v2t:"متواجدون في عُمان والإمارات",v2p:"متواجدون في سلطنة عُمان والإمارات العربية المتحدة، ونوفر الشحن إلى جميع دول مجلس التعاون الخليجي في أسرع وقت.",v3t:"دعم فني بيطري",v3p:"فريق من الأطباء البيطريين للرد على استفساراتك وترشيح البدائل المناسبة.",
+ ar:{brand:"الصفوة الدوائية",vpName:"في فارما",nHome:"الرئيسية",nProd:"منتجاتنا",nCamel:"أدوية سباق الهجن",nPre:"بالطلب المسبق",nCart:"حقيبة المشتريات",nContact:"تواصل معنا",
+  hTitle:"الصفوة الدوائية",scName:"الصفوة الدوائية",hSubCo:"فرع من فروع شركة في فارما",hSub:"نوفّر للأطباء البيطريين والمزارع والصيدليات البيطرية أدوية ومستلزمات معتمدة من أفضل الشركات، بالإضافة إلى أدوية ومكملات سباق الهجن، ونشحن إلى جميع دول الخليج.",hCta1:"منتجاتنا",hCta2:"أدوية سباق الهجن",
+  aTitle:"من نحن",aP1:"الصفوة الدوائية فرع من فروع شركة في فارما، ومتخصصة في توزيع الأدوية البيطرية والمستلزمات الصحية للحيوانات والدواجن. نعمل وكلاءً وموزعين لشركتي بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام)، ونحرص على وصول المنتج الأصلي بحالته المثالية لكل عملائنا.",aP2:"نخدم الأطباء البيطريين، والصيدليات البيطرية، ومزارع الماشية والدواجن، وملاك الهجن، ونقدّم الدعم الفني والمشورة في اختيار المنتج المناسب.",
+  v1t:"منتجات أصلية ومعتمدة",v1p:"كل منتجاتنا مسجّلة ومن شركات معتمدة، مع ضمان التخزين السليم.",v2t:"نخدم دول الخليج",v2p:"نوفر الشحن إلى جميع دول مجلس التعاون الخليجي في أسرع وقت.",v3t:"دعم فني بيطري",v3p:"فريق من الأطباء البيطريين للرد على استفساراتك وترشيح البدائل المناسبة.",
   sTitle:"خدماتنا",g1:"منتجات بيلكا (بيلاروسيا) وفيزاجريكو (فيتنام).",g2:"اطلب مسبقًا وأضف الأصناف إلى حقيبتك.",g3:"بيانات التواصل ونموذج الاستفسارات.",fTitle:"أسئلة شائعة",
   pSub:"منتجات الشركات التي نمثلها. اختر الشركة لعرض منتجاتها.",pSearch:"ابحث عن منتج أو مادة فعالة...",pOrder:"للطلب يمكنك التواصل معنا",pNote:"اضغط على أي منتج لعرض تفاصيله.",none:"لا توجد منتجات مطابقة لبحثك.",more:"عرض التفاصيل ←",back:"→ العودة إلى منتجاتنا",fComp:"التركيب",fForm:"الشكل الصيدلي والعبوة",fSpecies:"الحيوانات المستهدفة",fUse:"الاستخدام",hAdv:"مميزات المستحضر",hInd:"دواعي الاستعمال",hDose:"الجرعات حسب نوع الحيوان",hCi:"موانع الاستعمال",hWd:"فترة السحب",dSp:"نوع الحيوان",dDose:"الجرعة",vetNote:"يُستخدم تحت إشراف الطبيب البيطري.",soonInfo:"سيتم إضافة التركيب والجرعات والتفاصيل الكاملة لهذا المنتج قريبًا.",soon:"سيتم إضافة المنتجات قريبًا.",count:n=>`${n} منتج`,
-  cmSub:"أدوية ومكملات هجن السباق. أضف الأصناف المتوفرة إلى الحقيبة، أو اطلب الأصناف غير المتوفرة مسبقًا عبر واتساب.",cmSearch:"ابحث في أدوية الهجن...",cmNote:"الأسعار بالدولار الأمريكي. الأصناف المتوفرة تضاف إلى الحقيبة، وأصناف الطلب المسبق تُطلب عبر واتساب.",
+  cmSub:"أدوية ومكملات هجن السباق. أضف الأصناف المتوفرة إلى الحقيبة، أو أرسل طلبًا مسبقًا للأصناف غير المتوفرة.",cmSearch:"ابحث في أدوية الهجن...",cmNote:"الأسعار بالدولار الأمريكي. الأصناف المتوفرة تضاف إلى الحقيبة، وأصناف الطلب المسبق تُطلب من نموذج التواصل.",
   sorts:{def:"الترتيب الافتراضي",lo:"السعر: من الأقل",hi:"السعر: من الأعلى"},pre:"بالطلب المسبق",inStock:"متوفر",oldPrice:"السعر سابقًا",askPrice:"السعر عند الطلب",preOrder:"اطلب مسبقًا",dOrigin:"بلد المنشأ",preNote:"هذا الصنف غير متوفر حاليًا داخل الدولة. أرسل طلبك وسنبلغك بالسعر شاملًا الشحن ومدة التوصيل، ويتم التأكيد بدفع 50٪ من ثمن المنتج.",preMsg:(n,pk)=>`السلام عليكم، أريد طلب مسبق لصنف:\n${n}\n${pk}\nأرجو إبلاغي بالسعر شامل الشحن ومدة التوصيل.`,add:"أضف للحقيبة",added:"تمت الإضافة ✓",det:"التفاصيل",
   dPack:"العبوة",dUse:"الجرعة والاستخدام",dQty:"الكمية",close:"إغلاق",
-  ctSub:"راجع طلبك ثم أرسله على واتساب. سنتواصل معك لتأكيد الطلب وموعد التسليم.",ctEmpty:"حقيبتك فارغة.",ctBrowse:"تصفح أدوية سباق الهجن",ctTotal:"الإجمالي",ctNotes:"ملاحظات (اختياري)",ctSend:"إرسال الطلب على واتساب",remove:"حذف",
-  ctErr:"من فضلك اكتب الاسم ورقم الجوال.",ctReady:"تم تجهيز طلبك. اضغط لإرساله على واتساب:",
+  ctSub:"راجع طلبك ثم أرسله. سيصلنا طلبك على البريد الإلكتروني ونتواصل معك لتأكيد الطلب وموعد التسليم.",ctEmpty:"حقيبتك فارغة.",ctBrowse:"تصفح أدوية سباق الهجن",ctTotal:"الإجمالي",ctNotes:"ملاحظات (اختياري)",ctSend:"إرسال الطلب",remove:"حذف",
+  ctErr:"من فضلك اكتب الاسم ورقم الجوال.",sending:"جارٍ الإرسال...",sendFail:"تعذر الإرسال الآن. يمكنك إرسال الرسالة من تطبيق البريد:",iEmail:"البريد الإلكتروني (اختياري)",preGo:"اطلب مسبقًا",ctReady:"تم إرسال طلبك بنجاح، وسنتواصل معك قريبًا.",
   orderMsg:(lines,tot,n,p,no)=>`طلب جديد - أدوية سباق الهجن\n\n${lines}\n\nالإجمالي التقريبي: ${tot}\n\nالاسم: ${n}\nالجوال: ${p}${no?`\nملاحظات: ${no}`:""}`,
-  cSub:"يسعدنا تواصلك في أي وقت خلال ساعات العمل.",ciWa:"واتساب",ciPhone:"الهاتف",ciMail:"البريد الإلكتروني",ciAddr:"العنوان",addr:"سلطنة عُمان – جنوب الباطنة – بركاء",ciHours:"مواعيد العمل",hours:"السبت – الخميس، 9 ص – 6 م",
-  iTitle:"نموذج الاستفسارات",iName:"الاسم",iPhone:"رقم الجوال",iType:"نوع العميل",iCity:"الدولة / المدينة",iMsg:"استفسارك أو طلبك",iSend:"إرسال الاستفسار",iReady:"تم تجهيز رسالتك. اضغط لإرسالها على واتساب:",iOpen:"فتح واتساب",iErr:"من فضلك اكتب الاسم ورقم الجوال والاستفسار.",
+  cSub:"يسعدنا تواصلك في أي وقت. اكتب رسالتك وستصلنا على البريد الإلكتروني، ونرد عليك خلال ساعات العمل.",ciWa:"الشحن",ciPhone:"الهاتف",ciMail:"البريد الإلكتروني",ciAddr:"العنوان",ciHours:"مواعيد العمل",hours:"السبت – الخميس، 9 ص – 6 م",
+  iTitle:"نموذج الاستفسارات",iName:"الاسم",iPhone:"رقم الجوال",iType:"نوع العميل",iCity:"الدولة / المدينة",iMsg:"استفسارك أو طلبك",iSend:"إرسال الاستفسار",iReady:"تم إرسال رسالتك بنجاح، وسنرد عليك قريبًا.",iOpen:"الإرسال عبر تطبيق البريد",iErr:"من فضلك اكتب الاسم ورقم الجوال والاستفسار.",
   types:["طبيب بيطري","صيدلية بيطرية","مزرعة","مالك هجن","تاجر / موزع","أخرى"],
   inqMsg:(n,p,t,c,m)=>`استفسار جديد من الموقع\nالاسم: ${n}\nالجوال: ${p}\nنوع العميل: ${t}\nالمدينة: ${c||"-"}\n\n${m}`,
-  waMsg:"السلام عليكم، أريد الاستفسار عن منتجاتكم.",waTalk:"تحدث إلينا",fTag:"جميع الحقوق محفوظة",toggle:"English"},
- en:{brand:"V Pharma",nHome:"Home",nProd:"Our products",nCamel:"Camel racing medicines",nPre:"Pre-order",nCart:"Shopping bag",nContact:"Contact us",
-  hTitle:"V Pharma",scName:"Alsafwa Pharmaceutical",hSubCo:"A V Pharma company – Sultanate of Oman",hSub:"We supply vets, farms and veterinary pharmacies with approved medicines and supplies from leading manufacturers, plus camel racing medicines and supplements. We operate in the Sultanate of Oman and the United Arab Emirates, and ship to all GCC countries.",hCta1:"Our products",hCta2:"Camel racing medicines",
-  aTitle:"About us",aP1:"V Pharma specialises in distributing veterinary medicines and animal and poultry health supplies. We represent Beleka (Belarus) and Visagrico (Vietnam) and make sure every customer receives genuine products in perfect condition. Alsafwa Pharmaceutical in Oman is a V Pharma company.",aP2:"We serve veterinarians, veterinary pharmacies, livestock and poultry farms and camel owners, and offer technical support in choosing the right product.",
-  v1t:"Genuine, approved products",v1p:"Every product is registered and comes from approved manufacturers, with proper storage.",v2t:"Based in Oman and the UAE",v2p:"We operate in the Sultanate of Oman and the United Arab Emirates, and ship quickly to all Gulf Cooperation Council countries.",v3t:"Veterinary support",v3p:"Our vets answer your questions and suggest suitable alternatives.",
+  waMsg:"السلام عليكم، أريد الاستفسار عن منتجاتكم.",waTalk:"نشحن إلى جميع دول الخليج",fTag:"جميع الحقوق محفوظة",toggle:"English"},
+ en:{brand:"Alsafwa Pharmaceutical",vpName:"V Pharma",nHome:"Home",nProd:"Our products",nCamel:"Camel racing medicines",nPre:"Pre-order",nCart:"Shopping bag",nContact:"Contact us",
+  hTitle:"Alsafwa Pharmaceutical",scName:"Alsafwa Pharmaceutical",hSubCo:"A branch of V Pharma",hSub:"We supply vets, farms and veterinary pharmacies with approved medicines and supplies from leading manufacturers, plus camel racing medicines and supplements, and we ship to all GCC countries.",hCta1:"Our products",hCta2:"Camel racing medicines",
+  aTitle:"About us",aP1:"Alsafwa Pharmaceutical is a branch of V Pharma, specialising in veterinary medicines and animal and poultry health supplies. We represent Beleka (Belarus) and Visagrico (Vietnam) and make sure every customer receives genuine products in perfect condition.",aP2:"We serve veterinarians, veterinary pharmacies, livestock and poultry farms and camel owners, and offer technical support in choosing the right product.",
+  v1t:"Genuine, approved products",v1p:"Every product is registered and comes from approved manufacturers, with proper storage.",v2t:"Serving the GCC",v2p:"We ship quickly to all Gulf Cooperation Council countries.",v3t:"Veterinary support",v3p:"Our vets answer your questions and suggest suitable alternatives.",
   sTitle:"Our services",g1:"Products from Beleka (Belarus) and Visagrico (Vietnam).",g2:"Pre-order and add items to your bag.",g3:"Contact details and the inquiry form.",fTitle:"Frequently asked questions",
   pSub:"Products from the companies we represent. Choose a company to see its products.",pSearch:"Search a product or active ingredient...",pOrder:"To order, please contact us",pNote:"Tap any product to see its details.",none:"No products match your search.",more:"View details →",back:"← Back to our products",fComp:"Composition",fForm:"Form and pack",fSpecies:"Target species",fUse:"Use",hAdv:"Advantages",hInd:"Indications",hDose:"Dosage by animal species",hCi:"Contraindications",hWd:"Withdrawal period",dSp:"Animal species",dDose:"Dose",vetNote:"Use under veterinary supervision.",soonInfo:"Full composition, dosage and details for this product will be added soon.",soon:"Products will be added soon.",count:n=>`${n} products`,
-  cmSub:"Medicines and supplements for racing camels. Add in-stock items to your bag, or pre-order unavailable items on WhatsApp.",cmSearch:"Search camel medicines...",cmNote:"Prices are in US dollars. In-stock items go in the bag; pre-order items are ordered on WhatsApp.",
+  cmSub:"Medicines and supplements for racing camels. Add in-stock items to your bag, or send a pre-order request for unavailable items.",cmSearch:"Search camel medicines...",cmNote:"Prices are in US dollars. In-stock items go in the bag; pre-order items are requested through the contact form.",
   sorts:{def:"Default order",lo:"Price: low to high",hi:"Price: high to low"},pre:"Pre-order",inStock:"In stock",oldPrice:"Previous price",askPrice:"Price on request",preOrder:"Pre-order",dOrigin:"Origin",preNote:"This item is not currently available in the country. Send your order and we will tell you the price including shipping and the delivery time; the order is confirmed with a 50% payment.",preMsg:(n,pk)=>`Hello, I would like to pre-order:\n${n}\n${pk}\nPlease send me the price including shipping and the delivery time.`,add:"Add to bag",added:"Added ✓",det:"Details",
   dPack:"Pack",dUse:"Dose and use",dQty:"Quantity",close:"Close",
-  ctSub:"Review your order, then send it on WhatsApp. We will contact you to confirm it and the delivery date.",ctEmpty:"Your bag is empty.",ctBrowse:"Browse camel racing medicines",ctTotal:"Total",ctNotes:"Notes (optional)",ctSend:"Send order on WhatsApp",remove:"Remove",
-  ctErr:"Please enter your name and mobile number.",ctReady:"Your order is ready. Tap to send it on WhatsApp:",
+  ctSub:"Review your order, then send it. It reaches us by email and we will contact you to confirm it and the delivery date.",ctEmpty:"Your bag is empty.",ctBrowse:"Browse camel racing medicines",ctTotal:"Total",ctNotes:"Notes (optional)",ctSend:"Send order",remove:"Remove",
+  ctErr:"Please enter your name and mobile number.",sending:"Sending...",sendFail:"Sending failed. You can send the message from your email app:",iEmail:"Email (optional)",preGo:"Pre-order",ctReady:"Your order has been sent. We will contact you soon.",
   orderMsg:(lines,tot,n,p,no)=>`New order - camel racing medicines\n\n${lines}\n\nEstimated total: ${tot}\n\nName: ${n}\nMobile: ${p}${no?`\nNotes: ${no}`:""}`,
-  cSub:"We are happy to hear from you during working hours.",ciWa:"WhatsApp",ciPhone:"Phone",ciMail:"Email",ciAddr:"Address",addr:"Barka, South Al Batinah, Sultanate of Oman",ciHours:"Working hours",hours:"Saturday – Thursday, 9 am – 6 pm",
-  iTitle:"Inquiry form",iName:"Name",iPhone:"Mobile number",iType:"Customer type",iCity:"Country / city",iMsg:"Your inquiry or order",iSend:"Send inquiry",iReady:"Your message is ready. Tap to send it on WhatsApp:",iOpen:"Open WhatsApp",iErr:"Please enter your name, mobile number and inquiry.",
+  cSub:"We are happy to hear from you. Write your message and it reaches us by email; we reply during working hours.",ciWa:"Shipping",ciPhone:"Phone",ciMail:"Email",ciAddr:"Address",ciHours:"Working hours",hours:"Saturday – Thursday, 9 am – 6 pm",
+  iTitle:"Inquiry form",iName:"Name",iPhone:"Mobile number",iType:"Customer type",iCity:"Country / city",iMsg:"Your inquiry or order",iSend:"Send inquiry",iReady:"Your message has been sent. We will reply soon.",iOpen:"Send with your email app",iErr:"Please enter your name, mobile number and inquiry.",
   types:["Veterinarian","Veterinary pharmacy","Farm","Camel owner","Trader / distributor","Other"],
   inqMsg:(n,p,t,c,m)=>`New inquiry from the website\nName: ${n}\nMobile: ${p}\nCustomer type: ${t}\nCity: ${c||"-"}\n\n${m}`,
-  waMsg:"Hello, I would like to ask about your products.",waTalk:"Chat with us",fTag:"All rights reserved",toggle:"العربية"}
+  waMsg:"Hello, I would like to ask about your products.",waTalk:"We ship to all GCC countries",fTag:"All rights reserved",toggle:"العربية"}
 };
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const wa = (num, msg) => `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+const mailto = (subj, body) => `mailto:${CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
 const VIEWS = ['home','products','camel','cart','contact'];
 let L = 'ar', comp = COMPANIES[0].id, cart = {}, dlgItem = null, dlgQty = 1;
 try { const s = localStorage.getItem('safwa-lang'); if (s === 'en' || s === 'ar') L = s; } catch(e) {}
@@ -645,7 +642,7 @@ function renderItem(id){
 
 function badge(p){ const t = T[L]; return p.status === 'in' ? `<span class="instock">${t.inStock}</span>` : `<span class="pre">${t.pre}</span>`; }
 function priceHtml(p){ const t = T[L]; return p.status === 'in' ? `<span class="price">${money(p.price)}</span>` : (p.old ? `<span class="oldp">${t.oldPrice}: <b>${money(p.old)}</b></span>` : `<span class="oldp">${t.askPrice}</span>`); }
-function preLink(p){ return wa(CONFIG.whatsappOrders, T[L].preMsg(nm(p) + ' - ' + p.n, p.pack[L])); }
+function preLink(p){ return '#contact'; }
 function renderShop(){
   const t = T[L], q = $('#cq').value.trim().toLowerCase(), s = $('#csort').value;
   const pv = p => p.price || p.old || 0;
@@ -656,7 +653,7 @@ function renderShop(){
     <button class="ph" type="button" data-d="${p.id}" aria-label="${t.det}"><img src="${p.img}" alt="${esc(nm(p))}" loading="lazy"></button>
     <div class="bd">${badge(p)}<h3>${esc(nm(p))}</h3><span class="sp">${esc(p.sp[L])} · ${esc(p.pack[L])}</span>
     ${priceHtml(p)}
-    <div class="acts"><button type="button" class="btn-line" data-d="${p.id}">${t.det}</button>${p.status === 'in' ? `<button type="button" class="btn-acc" data-a="${p.id}">${t.add}</button>` : `<a class="btn btn-wa" href="${preLink(p)}" target="_blank" rel="noopener">${t.preOrder}</a>`}</div></div></article>`).join('') : `<p class="empty">${t.none}</p>`;
+    <div class="acts"><button type="button" class="btn-line" data-d="${p.id}">${t.det}</button>${p.status === 'in' ? `<button type="button" class="btn-acc" data-a="${p.id}">${t.add}</button>` : `<a class="btn btn-acc" href="#contact" data-pre="${p.id}">${t.preOrder}</a>`}</div></div></article>`).join('') : `<p class="empty">${t.none}</p>`;
 }
 
 function openDlg(id){
@@ -668,7 +665,7 @@ function openDlg(id){
     ${priceHtml(p)}<p style="margin:0">${esc(p.info[L])}</p>
     <dl><dt>${t.dPack}</dt><dd>${esc(p.pack[L])}</dd>${p.origin ? `<dt>${t.dOrigin}</dt><dd>${esc(p.origin[L])}</dd>` : ''}<dt>${t.dUse}</dt><dd>${esc(p.use[L])}</dd></dl>
     ${p.status === 'in' ? `<div class="qrow"><span>${t.dQty}</span><span class="stepper"><button type="button" data-q="-1">−</button><span id="dq">1</span><button type="button" data-q="1">+</button></span></div>
-    <button type="button" class="btn-acc" data-dadd>${t.add}</button>` : `<p class="oldp" style="margin:0">${t.preNote}</p><a class="btn btn-wa" href="${preLink(p)}" target="_blank" rel="noopener">${t.preOrder}</a>`}</div></div>`;
+    <button type="button" class="btn-acc" data-dadd>${t.add}</button>` : `<p class="oldp" style="margin:0">${t.preNote}</p><a class="btn btn-acc" href="#contact" data-pre="${p.id}">${t.preOrder}</a>`}</div></div>`;
   $('#dlg').showModal();
 }
 
@@ -695,9 +692,8 @@ function render(){
   d.lang = L; d.dir = L === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i]').forEach(el => { const v = t[el.dataset.i]; if (typeof v === 'string') el.textContent = v; });
   document.querySelectorAll('[data-ph]').forEach(el => el.placeholder = t[el.dataset.ph]);
-  document.title = L === 'ar' ? 'في فارما | الصفوة الدوائية' : 'V Pharma | Alsafwa Pharmaceutical';
+  document.title = L === 'ar' ? 'الصفوة الدوائية | في فارما' : 'Alsafwa Pharmaceutical | V Pharma';
   $('#lang').textContent = t.toggle;
-  document.querySelectorAll('.wa-link').forEach(a => a.href = wa(CONFIG.whatsappContact, t.waMsg));
   $('#waShow').textContent = t.waTalk; 
   $('#svcGrid').innerHTML = SVC.map(s => `<div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${s.i}</svg><h3>${s.t[L]}</h3><p>${s.p[L]}</p></div>`).join('');
   $('#faqList').innerHTML = FAQ.map(f => `<details><summary>${f.q[L]}</summary><p>${f.a[L]}</p></details>`).join('');
@@ -716,6 +712,28 @@ function showMsg(box, text, href){
   box.style.display = 'block'; box.firstElementChild.textContent = text;
   const a = box.querySelector('a'); a.style.display = href ? '' : 'none'; if (href) a.href = href;
 }
+
+async function sendMail(form, box, subj, body, from, done){
+  const t = T[L], btn = form.querySelector('button[type=submit]');
+  btn.disabled = true; showMsg(box, t.sending);
+  try {
+    const data = {_subject: subj, _template: 'box', _captcha: 'false', message: body};
+    if (from) { data.email = from; data._replyto = from; }
+    const res = await fetch(`https://formsubmit.co/ajax/${CONFIG.email}`, {method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify(data)});
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || String(j.success) === 'false') throw new Error(j.message || res.status);
+    done();
+  } catch (err) {
+    showMsg(box, t.sendFail, mailto(subj, body));
+  } finally { btn.disabled = false; }
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-pre]'); if (!a) return;
+  const p = CAMEL.find(x => x.id === a.dataset.pre); if (!p) return;
+  if ($('#dlg').open) $('#dlg').close();
+  $('#fMsg').value = T[L].preMsg(nm(p) + ' - ' + p.n, p.pack[L]);
+  setTimeout(() => $('#fName').focus(), 50);
+});
 
 $('#lang').addEventListener('click', () => { L = L === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('safwa-lang', L); } catch(e) {} render(); });
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; comp = b.dataset.c; render(); });
@@ -747,13 +765,15 @@ $('#sumForm').addEventListener('submit', e => {
   if (!n || !p) { showMsg($('#oMsg'), t.ctErr); return; }
   const lines = items.map(({p: it, q}, i) => `${i + 1}. ${nm(it)} - ${it.n} (${it.pack[L]}) × ${q} = ${money(it.price * q)}`).join('\n');
   const tot = money(items.reduce((s, x) => s + x.p.price * x.q, 0));
-  showMsg($('#oMsg'), t.ctReady, wa(CONFIG.whatsappOrders, t.orderMsg(lines, tot, n, p, $('#oNotes').value.trim())));
+  const body = t.orderMsg(lines, tot, n, p, $('#oNotes').value.trim());
+  sendMail(e.target, $('#oMsg'), L === 'ar' ? 'طلب جديد - أدوية سباق الهجن' : 'New order - camel racing medicines', body, $('#oEmail').value.trim(), () => { for (const k in cart) delete cart[k]; save(); renderCart(); showMsg($('#oMsg'), t.ctReady); });
 });
 $('#inquiry').addEventListener('submit', e => {
   e.preventDefault();
   const t = T[L], n = $('#fName').value.trim(), p = $('#fPhone').value.trim(), m = $('#fMsg').value.trim();
   if (!n || !p || !m) { showMsg($('#fMsgBox'), t.iErr); return; }
-  showMsg($('#fMsgBox'), t.iReady, wa(CONFIG.whatsappContact, t.inqMsg(n, p, $('#fType').value, $('#fCity').value.trim(), m)));
+  const body = t.inqMsg(n, p, $('#fType').value, $('#fCity').value.trim(), m);
+  sendMail(e.target, $('#fMsgBox'), L === 'ar' ? 'استفسار جديد من الموقع' : 'New inquiry from the website', body, $('#fEmail').value.trim(), () => { e.target.reset(); showMsg($('#fMsgBox'), t.iReady); });
 });
 window.addEventListener('hashchange', route);
 $('#yr').textContent = new Date().getFullYear();
